@@ -1,0 +1,32 @@
+{
+  "upstreamRelease": "https://github.com/foundryvtt/dnd5e/releases/tag/release-5.3.3",
+  "upstreamVersion": "5.3.3",
+  "userSuppliedZipSha256": "6e79a2652822a7db0e2553d02345e8c4416fb5587d04652bab10a999b4e72d07",
+  "coreFilesSha256": {
+    "dnd5e.mjs": "79ca2c817017a27c2fcea11d53d4b2a1b0238fe72e5597dde14197a629e77c4f",
+    "dnd5e-compiled.mjs.map": "146bdf5ca764df2db6520b0f81e9fcea40278cd53325fd8fcbfb0f0bd0b049b1",
+    "dnd5e.css": "4084113aa89aea6880cd9da14d472bdb47edca6356f991a0dc4f0127b6761f17",
+    "LICENSE.txt": "bd846b9ef9f17198de6278678eb2e848734141182dc193e9c7bcff3985fe2b26",
+    "system.json": "b49e9ca38efacfb1e98761fb59d47b6f4b8709d92653a31dd6434e16677c7e0e"
+  },
+  "sourceModules": 350,
+  "handlebarsTemplates": 284,
+  "imported": [
+    "MIT JavaScript",
+    "recovered source modules",
+    "Handlebars templates",
+    "stylesheet",
+    "license",
+    "original system manifest (reference only)"
+  ],
+  "excluded": [
+    "tokens",
+    "icons",
+    "ui",
+    "fonts",
+    "packs",
+    "localizations",
+    "SRD compendium game material"
+  ],
+  "runtimeStatus": "REFERENCE_ONLY_NOT_HKRPG"
+}
