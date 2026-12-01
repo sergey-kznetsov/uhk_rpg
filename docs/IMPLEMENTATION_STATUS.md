@@ -14,3 +14,10 @@
 [GitHub Actions S00 SUCCESS](https://github.com/sergey-kznetsov/uhk_rpg/actions/runs/46737837948), коммит `9d0dda9f57a83afd8f05755694fb4e3343ab677e`: 5 SHA-256 исходных файлов совпали с присланным dnd5e.zip; импортированы 350 .mjs, 284 .hbs, bundled JS/CSS и MIT LICENSE. Ограниченные лицензиями изображения, токены, шрифты, D&D пакеты не импортированы. S00 DONE подтверждается кодом `scripts/verify_vendor.py` и состоянием `docs/PROJECT_STATE.json`.
 
 Следующий единственный этап: S01.1 — создать полную пофайловую ведомость; после проверки перейти к S01.2 (ручной аудит соответствий). Нельзя перескакивать к S02 или объявлять Foundry runtime существующим.
+
+
+## 2026-12-02 — S01.1 DONE / S01.2 batch 001 ARCH_REVIEWED
+
+[Actions S01.1 SUCCESS](https://github.com/sergey-kznetsov/uhk_rpg/actions/runs/46738257484), `docs/TRACEABILITY.csv` содержит 634 исходные позиции: 350 .mjs и 284 .hbs, их статические импорты и целевые категории HKRPG. Это автоматическая полнота файлов, НЕ полнота семантического анализа.
+
+Ручной архитектурный аудит первых пяти строк: `docs/S01_REVIEW_001.md` — `dnd5e.mjs`, Accordion, ActivityChoiceDialog, ActivitySheet, ActivityUsageDialog. Решены направления переноса, не менялись игровые механики. **Следующая строго S01-S-006** `attack-sheet.mjs`, этап S02 запрещён до закрытия S01.
