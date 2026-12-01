@@ -44,8 +44,17 @@ def main():
     target = root / "vendor" / "dnd5e"
     with ZipFile(args.archive) as z:
         names = set(z.namelist())
+        prefixes = sorted({
+            name[:-len("dnd5e.mjs")]
+            for name in names
+            if name.endswith("dnd5e.mjs") and name.count("/") <= 2
+        })
+        if len(prefixes) != 1:
+            raise RuntimeError(f"Cannot identify one release root: {prefixes}")
+        prefix = prefixes[0]
+        print(f"Detected release root: {prefix!r}")
         for name, fingerprint in EXPECTED.items():
-            archive_path = "dnd5e/" + name
+            archive_path = prefix + name
             if archive_path not in names:
                 raise RuntimeError(f"Required file missing: {archive_path}")
             actual = sha(z.read(archive_path))
@@ -54,9 +63,9 @@ def main():
 
         for name in ("dnd5e.mjs", "dnd5e.css", "LICENSE.txt", "system.json"):
             destination = "original-system.json" if name == "system.json" else name
-            write(target, destination, z.read("dnd5e/" + name))
+            write(target, destination, z.read(prefix + name))
 
-        map_data = json.loads(z.read("dnd5e/dnd5e-compiled.mjs.map"))
+        map_data = json.loads(z.read(prefix + "dnd5e-compiled.mjs.map"))
         sources = map_data.get("sources", [])
         content = map_data.get("sourcesContent", [])
         if len(sources) != EXPECTED_SOURCE_COUNT or len(content) != EXPECTED_SOURCE_COUNT:
@@ -72,12 +81,12 @@ def main():
 
         templates = [
             name for name in sorted(names)
-            if name.startswith("dnd5e/templates/") and name.endswith(".hbs")
+            if name.startswith(prefix + "templates/") and name.endswith(".hbs")
         ]
         if len(templates) != EXPECTED_TEMPLATES:
             raise RuntimeError(f"Expected {EXPECTED_TEMPLATES} templates, got {len(templates)}")
         for name in templates:
-            write(target / "templates", name.removeprefix("dnd5e/templates/"), z.read(name))
+            write(target / "templates", name.removeprefix(prefix + "templates/"), z.read(name))
 
     index = {
         "upstreamRelease": UPSTREAM,
