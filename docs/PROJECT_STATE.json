@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "project": "Фарлум 2.0 / Unofficial Hollow Knight RPG",
+  "repository": "sergey-kznetsov/uhk_rpg",
+  "branch": "main",
+  "activeStage": "S00",
+  "status": "IN_PROGRESS",
+  "completedStages": [],
+  "nextAction": "Verify GitHub Actions vendor import, 350 modules/284 HBS, source SHA; only then enter S01",
+  "lastEvidence": "Read-only inspection of user dnd5e 5.3.3 and upstream release; no code imported yet",
+  "baseline": "dnd5e 5.3.3; user archive SHA-256 6e79a2652822a7db0e2553d02345e8c4416fb5587d04652bab10a999b4e72d07",
+  "oldFarlum": "sergey-kznetsov/hk-rpg-foundry main 0.4.105 READ_ONLY",
+  "vendorRuntime": "NOT_IMPORTED",
+  "foundryE2E": "NOT_RUN",
+  "hnWorld": "NO_MIGRATION",
+  "sourceMapping": "S01_PENDING"
+}
