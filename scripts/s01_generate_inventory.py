@@ -58,8 +58,8 @@ def categorize(path):
     return "application", *MATRIX["application"]
 
 def imports(text):
-    matches = re.findall(r"\\bfrom\\s+['\"]([^'\"]+)['\"]", text)
-    return ";".join(sorted(set(matches))[:16])
+    matches = re.findall(r"\bfrom\s+['\"]([^'\"]+)['\"]", text)
+    return ";".join(sorted(set(matches)))
 
 def main():
     src_files = sorted(SRC.rglob("*.mjs"))
