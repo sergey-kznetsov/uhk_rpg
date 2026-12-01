@@ -58,6 +58,11 @@
       "After commit, confirm live main SHA and state; commit without evidence is not DONE"
     ],
     "reviewEvidence": "docs/S01_REVIEW_*.md; docs/QA_EVIDENCE.md; docs/TRACEABILITY.csv",
-    "world": "Never migrate hn without separate backup approval"
+    "world": "Never migrate hn without separate backup approval",
+    "s01ReviewPhases": [
+      "ARCHITECTURE: sequentially inspect 634 source files and templates, mark only ARCH_REVIEWED_HK_RULES_PENDING",
+      "SEMANTIC: revisit files 001–634 in the same order, verify exact HK rule sources, use SEMANTIC_REVIEWED or justified NOT_APPLICABLE_REVIEWED",
+      "ACCEPTANCE: S01_ACCEPTANCE.md and validator PASS, only then stage S02"
+    ]
   }
 }

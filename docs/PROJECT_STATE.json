@@ -18,5 +18,7 @@
   "sourceMapping": "S01.1_634_ACCOUNTED;S01.2_FIRST_6_ARCH_REVIEWED",
   "stageTotalItems": 634,
   "reviewedItems": 6,
-  "nextItemId": "S01-S-007"
+  "nextItemId": "S01-S-007",
+  "reviewPhase": "ARCHITECTURE",
+  "semanticReviewedItems": 0
 }

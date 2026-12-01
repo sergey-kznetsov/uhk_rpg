@@ -98,6 +98,20 @@ class CheckpointGuardTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "cannot claim Foundry E2E"):
             validate_checkpoint(self.root)
 
+    def test_reject_semantic_pass_early(self):
+        state = self.state()
+        state["reviewPhase"] = "SEMANTIC"
+        self.put_state(state)
+        with self.assertRaisesRegex(ValueError, "before 634 architecture reviews"):
+            validate_checkpoint(self.root)
+
+    def test_reject_marked_semantics_during_architecture_pass(self):
+        rows, fields = self.rows()
+        rows[0]["mappingReview"] = "SEMANTIC_REVIEWED"
+        self.put_rows(rows, fields)
+        with self.assertRaisesRegex(ValueError, "Cannot mark semantic reviews"):
+            validate_checkpoint(self.root)
+
     def test_generator_cannot_erase_reviews(self):
         result = subprocess.run(
             [sys.executable, str(REPO / "scripts" / "s01_generate_inventory.py"), "unused.zip"],

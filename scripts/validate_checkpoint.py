@@ -84,6 +84,10 @@ def validate_checkpoint(root: Path):
         require(row["hkRulePage"] != "TO_AUDIT", f"No review reference at {row['id']}")
         review_count += 1
 
+    # S01 requires two fully sequential passes. Architecture reviews cannot
+    # masquerade as source-verified semantic reviews or unlock S02.
+    semantic_count = sum(r["mappingReview"] in FINAL_REVIEWED for r in rows)
+
     if "S01" in completed:
         require(review_count == 634, "S01 cannot finish while files remain unreviewed")
         require(all(r["mappingReview"] in FINAL_REVIEWED for r in rows),
@@ -97,7 +101,28 @@ def validate_checkpoint(root: Path):
                 "S01 stageTotalItems should be 634")
         require(state.get("reviewedItems") == review_count,
                 f"State reviewedItems={state.get('reviewedItems')}; counted {review_count}")
-        next_item = rows[review_count]["id"] if review_count < 634 else "S01-ACCEPTANCE"
+        phase = state.get("reviewPhase")
+        if phase == "ARCHITECTURE":
+            require(review_count < 634,
+                    "Architecture pass is complete: switch to SEMANTIC pass in the same commit")
+            require(semantic_count == 0,
+                    "Cannot mark semantic reviews during the architecture pass")
+            next_item = rows[review_count]["id"]
+        elif phase == "SEMANTIC":
+            require(review_count == 634,
+                    "Cannot enter SEMANTIC pass before 634 architecture reviews")
+            saw_unverified_semantics = False
+            for row in rows:
+                if row["mappingReview"] not in FINAL_REVIEWED:
+                    saw_unverified_semantics = True
+                else:
+                    require(not saw_unverified_semantics,
+                            f"Non-sequential semantic review at {row['id']}")
+            next_item = rows[semantic_count]["id"] if semantic_count < 634 else "S01-ACCEPTANCE"
+        else:
+            raise ValueError(f"Unknown S01 reviewPhase: {phase!r}")
+        require(state.get("semanticReviewedItems") == semantic_count,
+                f"semanticReviewedItems mismatch: expected {semantic_count}")
         require(state.get("nextItemId") == next_item,
                 f"Next should be {next_item}, not {state.get('nextItemId')}")
         require(next_item in state.get("nextAction", ""),
@@ -106,7 +131,7 @@ def validate_checkpoint(root: Path):
                 "Vendor baseline cannot be declared HK runtime during S01")
         require(state.get("foundryE2E") == "NOT_RUN",
                 "S01 architecture review cannot claim Foundry E2E")
-        print(f"PASS: S00 complete; S01 reviewed {review_count}/634; next {next_item}; "
+        print(f"PASS: S00 complete; S01 {phase}: architecture={review_count}/634, semantic={semantic_count}/634; next {next_item}; "
               "runtime NOT_STARTED, Foundry E2E NOT_RUN")
     else:
         print(f"PASS: stages prefix valid, active {active}, ledger {review_count}/634")
