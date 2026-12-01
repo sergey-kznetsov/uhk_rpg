@@ -4,16 +4,16 @@
   "repository": "sergey-kznetsov/uhk_rpg",
   "branch": "main",
   "activeStage": "S01",
-  "status": "NOT_STARTED",
+  "status": "IN_PROGRESS",
   "completedStages": [
     "S00"
   ],
-  "nextAction": "Verify GitHub Actions vendor import, 350 modules/284 HBS, source SHA; only then enter S01",
-  "lastEvidence": "vendor/dnd5e/PROVENANCE.json; 350 modules, 284 HBS, 5 SHA-256 checks",
+  "nextAction": "S01.2: inspect and approve semantic HKRPG replacements/dependencies for 634 ledger rows; do not jump to S02",
+  "lastEvidence": "docs/TRACEABILITY.csv + docs/S01_INVENTORY.json; 350 sources/284 HBS",
   "baseline": "dnd5e 5.3.3; user archive SHA-256 6e79a2652822a7db0e2553d02345e8c4416fb5587d04652bab10a999b4e72d07",
   "oldFarlum": "sergey-kznetsov/hk-rpg-foundry main 0.4.105 READ_ONLY",
   "vendorRuntime": "REFERENCE_ONLY_NOT_HKRPG",
   "foundryE2E": "NOT_RUN",
   "hnWorld": "NO_MIGRATION",
-  "sourceMapping": "S01_PENDING"
+  "sourceMapping": "S01.1_INVENTORY_634_UNREVIEWED"
 }
