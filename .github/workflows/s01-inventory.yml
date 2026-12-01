@@ -7,6 +7,7 @@ on:
       - "MASTER_PLAN.md"
       - "docs/**"
       - "scripts/validate_checkpoint.py"
+      - "tests/test_checkpoint.py"
       - "scripts/s01_generate_inventory.py"
       - ".github/workflows/s01-inventory.yml"
   workflow_dispatch:
@@ -19,5 +20,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Validate source ledger and sequential checkpoint
         run: python3 scripts/validate_checkpoint.py
+      - name: Negative regression tests for stage skips, status corruption and ledger reset
+        run: python3 -m unittest discover -s tests -p 'test_checkpoint.py' -v
       - name: Verify no checkout mutation
         run: git diff --exit-code && git diff --cached --exit-code
