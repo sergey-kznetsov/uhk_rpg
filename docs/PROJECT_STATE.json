@@ -8,12 +8,12 @@
   "completedStages": [
     "S00"
   ],
-  "nextAction": "S01.2 next item S01-S-006: module/applications/activity/attack-sheet.mjs; never skip or start S02",
-  "lastEvidence": "docs/TRACEABILITY.csv; docs/S01_INVENTORY.json; docs/S01_REVIEW_001.md; S00 CI success",
+  "nextAction": "S01.2 next item S01-S-007: module/applications/activity/cast-sheet.mjs; never skip or start S02",
+  "lastEvidence": "docs/TRACEABILITY.csv; docs/S01_REVIEW_002.md; docs/QA_EVIDENCE.md; S00 CI success",
   "baseline": "dnd5e 5.3.3; user archive SHA-256 6e79a2652822a7db0e2553d02345e8c4416fb5587d04652bab10a999b4e72d07",
   "oldFarlum": "sergey-kznetsov/hk-rpg-foundry main 0.4.105 READ_ONLY",
   "vendorRuntime": "REFERENCE_ONLY_NOT_HKRPG",
   "foundryE2E": "NOT_RUN",
   "hnWorld": "NO_MIGRATION",
-  "sourceMapping": "S01.1_634_ACCOUNTED;S01.2_FIRST_5_ARCH_REVIEWED"
+  "sourceMapping": "S01.1_634_ACCOUNTED;S01.2_FIRST_6_ARCH_REVIEWED"
 }
