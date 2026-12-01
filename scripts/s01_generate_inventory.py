@@ -91,7 +91,7 @@ def main():
     if len(rows) != 634:
         raise SystemExit("Unmapped source entries")
     output = io.StringIO(newline="")
-    writer = csv.DictWriter(output,fieldnames=list(rows[0].keys()))
+    writer = csv.DictWriter(output,fieldnames=list(rows[0].keys()),lineterminator="\n")
     writer.writeheader()
     writer.writerows(rows)
     dest = ROOT / "docs" / "TRACEABILITY.csv"
