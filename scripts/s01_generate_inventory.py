@@ -62,6 +62,12 @@ def imports(text):
     return ";".join(sorted(set(matches)))
 
 def main():
+    # S01.1 is an irreversible one-time bootstrap: never overwrite manually reviewed rows.
+    if (ROOT / "docs" / "TRACEABILITY.csv").exists():
+        raise SystemExit(
+            "PROTECTED: docs/TRACEABILITY.csv already exists. "
+            "Never regenerate; use scripts/validate_checkpoint.py to verify it."
+        )
     src_files = sorted(SRC.rglob("*.mjs"))
     tpl_files = sorted(TPL.rglob("*.hbs"))
     if (len(src_files), len(tpl_files)) != (350, 284):

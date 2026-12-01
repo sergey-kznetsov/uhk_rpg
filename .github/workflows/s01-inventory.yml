@@ -1,41 +1,23 @@
-name: S01.1 build 634-file migration traceability ledger
+name: Checkpoint guard — read-only
 on:
   push:
     branches: [main]
     paths:
-      - ".github/workflows/s01-inventory.yml"
+      - "AGENTS.md"
+      - "MASTER_PLAN.md"
+      - "docs/**"
+      - "scripts/validate_checkpoint.py"
       - "scripts/s01_generate_inventory.py"
+      - ".github/workflows/s01-inventory.yml"
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
-  trace:
+  checkpoint:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Create full traceability file
-        run: python3 scripts/s01_generate_inventory.py
-      - name: Validate 634 entries, stage sequencing and safety
-        run: |
-          python3 - <<'PY'
-          import csv,json
-          from pathlib import Path
-          with open('docs/TRACEABILITY.csv',encoding='utf-8') as f: r=list(csv.DictReader(f))
-          assert len(r)==634
-          assert sum(x['kind']=='SOURCE' for x in r)==350
-          assert sum(x['kind']=='TEMPLATE' for x in r)==284
-          assert all(x['hkrpgTarget'] and x['mappingReview']=='NEEDS_MANUAL_REVIEW' for x in r)
-          s=json.loads(Path('docs/PROJECT_STATE.json').read_text())
-          assert s['completedStages']==['S00'] and s['activeStage']=='S01'
-          assert s['status']=='IN_PROGRESS'
-          print('PASS: 634 traced, no stage skipped; review not claimed')
-          PY
-          git diff --check
-      - name: Commit first reviewable inventory and stage checkpoint
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/TRACEABILITY.csv docs/S01_INVENTORY.json docs/PROJECT_STATE.json
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "docs(S01.1): trace all 350 modules and 284 templates for HK conversion"
-          git push origin HEAD:main
+      - name: Validate source ledger and sequential checkpoint
+        run: python3 scripts/validate_checkpoint.py
+      - name: Verify no checkout mutation
+        run: git diff --exit-code && git diff --cached --exit-code

@@ -8,12 +8,15 @@
   "completedStages": [
     "S00"
   ],
-  "nextAction": "S01.2 next item S01-S-007: module/applications/activity/cast-sheet.mjs; never skip or start S02",
-  "lastEvidence": "docs/TRACEABILITY.csv; docs/S01_REVIEW_002.md; docs/QA_EVIDENCE.md; S00 CI success",
+  "nextAction": "S01.2 / S01-S-007: inspect and review vendor/dnd5e/source/module/applications/activity/cast-sheet.mjs; after committing the single next review, run checkpoint validator; DO NOT start S02",
+  "lastEvidence": "S00 verified in GitHub Actions #46737837948; S01.1 verified #46738257484; S01-S-006 review commit e4522f112e702febdaea26ab258e0968ff8d7003; docs/S01_REVIEW_001.md, docs/S01_REVIEW_002.md; runtime/E2E NOT_RUN",
   "baseline": "dnd5e 5.3.3; user archive SHA-256 6e79a2652822a7db0e2553d02345e8c4416fb5587d04652bab10a999b4e72d07",
   "oldFarlum": "sergey-kznetsov/hk-rpg-foundry main 0.4.105 READ_ONLY",
   "vendorRuntime": "REFERENCE_ONLY_NOT_HKRPG",
   "foundryE2E": "NOT_RUN",
   "hnWorld": "NO_MIGRATION",
-  "sourceMapping": "S01.1_634_ACCOUNTED;S01.2_FIRST_6_ARCH_REVIEWED"
+  "sourceMapping": "S01.1_634_ACCOUNTED;S01.2_FIRST_6_ARCH_REVIEWED",
+  "stageTotalItems": 634,
+  "reviewedItems": 6,
+  "nextItemId": "S01-S-007"
 }

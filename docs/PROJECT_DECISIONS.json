@@ -36,5 +36,28 @@
     "stateFile": "docs/PROJECT_STATE.json",
     "firstIncompleteStageOnly": true,
     "neverClaimLiveE2EWithoutFoundry": true
+  },
+  "chatContinuityPolicy20261202": {
+    "date": "2026-12-02",
+    "status": "OWNER_DIRECTIVE_ENFORCED",
+    "principle": "Review the current main checkout; zero trust in chat summaries or generated percentages",
+    "canonicalCheckpoint": "docs/PROJECT_STATE.json; nextItemId and reviewedItems verified by scripts/validate_checkpoint.py against docs/TRACEABILITY.csv",
+    "nextWork": "S01-S-007; one sequential ledger row review at a time; update docs and commit before advancing",
+    "auditStates": {
+      "NEEDS_MANUAL_REVIEW": "not inspected",
+      "ARCH_REVIEWED_HK_RULES_PENDING": "architecture proposal only, rules not fully accepted and no runtime",
+      "SEMANTIC_REVIEWED": "source-backed detailed semantic mapping audited, not implementation",
+      "NOT_APPLICABLE_REVIEWED": "documented HK alternative/no D&D behavior, not implementation"
+    },
+    "obligations": [
+      "Never run scripts/s01_generate_inventory.py again once TRACEABILITY exists",
+      "Run python3 scripts/validate_checkpoint.py before committing every checkpoint",
+      "Do not claim Foundry/Node game tests from JS assertions checking CSV integrity",
+      "Keep current stage and exact nextItemId; abort on mismatch, do not auto fix by resetting ledger",
+      "Do not invent numeric formula/rules; use exact book source and explicit test plan",
+      "After commit, confirm live main SHA and state; commit without evidence is not DONE"
+    ],
+    "reviewEvidence": "docs/S01_REVIEW_*.md; docs/QA_EVIDENCE.md; docs/TRACEABILITY.csv",
+    "world": "Never migrate hn without separate backup approval"
   }
 }
