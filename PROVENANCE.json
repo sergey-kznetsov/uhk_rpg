@@ -1,0 +1,32 @@
+{
+  "repositoryRole": "READ_ONLY_DND_CODE_REFERENCE",
+  "gameDevelopmentRepository": "sergey-kznetsov/hk-rpg-foundry",
+  "originalSystem": "foundryvtt/dnd5e",
+  "upstreamVersion": "5.3.3",
+  "ownerZipSha256": "6e79a2652822a7db0e2553d02345e8c4416fb5587d04652bab10a999b4e72d07",
+  "ownerZipEntries": 1536,
+  "codeSourcesRecoveredFromZipSourcemap": 350,
+  "handlebarsTemplatesFromZip": 284,
+  "included": [
+    "source/",
+    "templates/",
+    "dnd5e.mjs",
+    "dnd5e.css",
+    "system.json",
+    "lang/en.json",
+    "LICENSE.txt"
+  ],
+  "omitted": [
+    "tokens/",
+    "icons/",
+    "ui/",
+    "fonts/",
+    "packs/",
+    "json/*-migration.json",
+    "json/fa-token-mapping.json",
+    "dnd5e-compiled.mjs.map"
+  ],
+  "disclaimer": "Reference-only, missing runtime asset/content dependencies; not installable. Source map remains in owner's supplied archive.",
+  "snapshotBranch": "archive/pre-dnd-code-only-2026-12-02",
+  "note": "Source tree and templates copied from previously verified vendor import of user ZIP; en.json imported from exact tagged upstream release-5.3.3."
+}
