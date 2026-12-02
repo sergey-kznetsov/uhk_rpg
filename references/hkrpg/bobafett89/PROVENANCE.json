@@ -43,6 +43,62 @@
     {
       "path": "system.json",
       "blob": "e53c08c5592bb0b78e09b0d607dd6f713e954bb6"
+    },
+    {
+      "path": "css/hkrpgStyle.css",
+      "blob": "ff640d59d97bd6cca01f445c46cc9a1ccc7920e4"
+    },
+    {
+      "path": "languages/en.json",
+      "blob": "956ec24d027d4f85d515a92172a052c6afff1331"
+    },
+    {
+      "path": "languages/ru.json",
+      "blob": "70096d695f55cfc0b7887989b95f3238c39dcd47"
+    },
+    {
+      "path": "readme.txt",
+      "blob": "3e12c448f92b188dfbb881cef6013eb6c1362366"
+    },
+    {
+      "path": "templates/Actors/Parts/EquipmentTab.hbs",
+      "blob": "acab1d106f0078cc66da482e95eaa42a2b720120"
+    },
+    {
+      "path": "templates/Actors/Parts/HeaderPart.hbs",
+      "blob": "5260395ef2283cb9402ed44377888e52766fa11e"
+    },
+    {
+      "path": "templates/Actors/Parts/SkillsTab.hbs",
+      "blob": "8d82667f0ffa295e367ae9e236af646ee4208daf"
+    },
+    {
+      "path": "templates/Actors/Parts/SpecialTab.hbs",
+      "blob": "98c10a24cb996f122fad35d63e0b38c691209f99"
+    },
+    {
+      "path": "templates/Actors/PlayerSheet.hbs",
+      "blob": "63333b3dc8e3bc2c2357e6711ee56134dbe8caa2"
+    },
+    {
+      "path": "templates/Effects/ActorEffectSheet.hbs",
+      "blob": "69f456d490895e11ff805b2a42605e3be56ec54b"
+    },
+    {
+      "path": "templates/Effects/AttrBonusSheet.hbs",
+      "blob": "ea607186b66069e50a3b8a0f7433bbe2f96e420f"
+    },
+    {
+      "path": "templates/EquipmentSheets/ArcaneFociSheet.hbs",
+      "blob": "2174a82093669dee63a60d0039785c5a441477ee"
+    },
+    {
+      "path": "templates/EquipmentSheets/ArmorSheet.hbs",
+      "blob": "ede1c8dddafb54be60fa046286c1fd7038986848"
+    },
+    {
+      "path": "templates/EquipmentSheets/CharmSheet.hbs",
+      "blob": "e7d320347e7356c0e9ea4a61594cc637da69a5d5"
     }
   ]
 }
