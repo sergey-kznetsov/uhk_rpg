@@ -43,6 +43,46 @@
     {
       "path": "module/sheets/item-sheet.mjs",
       "blob": "fa55b05dcacbe6696a31e12a1913c61aa7c9c1c3"
+    },
+    {
+      "path": "module/data/item/armor.mjs",
+      "blob": "673264017784dcac48608de983620115bd69201e"
+    },
+    {
+      "path": "module/data/item/shield.mjs",
+      "blob": "18b00aa4c005bc8ff3508032578b5440086531e9"
+    },
+    {
+      "path": "module/data/item/charm.mjs",
+      "blob": "1dd8d393511f5be26a3ee67b68e412bb93b3e2af"
+    },
+    {
+      "path": "module/data/item/trait.mjs",
+      "blob": "f806c0261e7243d2f0db58f8543ec486519c47cd"
+    },
+    {
+      "path": "module/data/item/consumable.mjs",
+      "blob": "dc5e88e9b6297b8dd0eb656d8265be06c7f983bf"
+    },
+    {
+      "path": "module/data/item/modifier.mjs",
+      "blob": "a9dd97c207194c2ce2f1df2ec1fd79a10b22ea60"
+    },
+    {
+      "path": "module/data/item/proficiency.mjs",
+      "blob": "d96d26a7a420cf17e0279470d0404bc30d725b2d"
+    },
+    {
+      "path": "module/data/actor/character.mjs",
+      "blob": "7600e7e75c6f5fe37047278007c9b5b27a72fcc9"
+    },
+    {
+      "path": "module/data/actor/npc.mjs",
+      "blob": "05222c2b56a619f161be72759c4e0e1bb6d39dba"
+    },
+    {
+      "path": "module/u-hk-rpg.mjs",
+      "blob": "c9f6a6caf50cc6e520e04ea67a1f219832143aaa"
     }
   ]
 }
