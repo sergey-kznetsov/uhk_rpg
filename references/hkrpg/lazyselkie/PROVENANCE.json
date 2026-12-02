@@ -43,6 +43,62 @@
     {
       "path": "template.json",
       "blob": "cccb6a811a6c883199e90c0db5a56f2d109ea24f"
+    },
+    {
+      "path": "README.md",
+      "blob": "b7569d12113126fcb58f7365a41ae16b83eaed7b"
+    },
+    {
+      "path": "gulpfile.js",
+      "blob": "1ebead457e0b7d65623e59c8e631cb627c817cdf"
+    },
+    {
+      "path": "lang/en.json",
+      "blob": "f19b289ebfa3c8eb63d1c4e0915d22f2679cc19b"
+    },
+    {
+      "path": "lang/ru.json",
+      "blob": "ecc73669c6ac330a1536e047b48db7cd77b861c2"
+    },
+    {
+      "path": "module/macro.js",
+      "blob": "11076db3cc405412024c4128899369edb03325e7"
+    },
+    {
+      "path": "module/templates.js",
+      "blob": "17c615094f0c41330e416fd2483d2e15724c2fd1"
+    },
+    {
+      "path": "package.json",
+      "blob": "d3f8ed221035979cf7ff4e3047313a4f83811a9c"
+    },
+    {
+      "path": "styles/hk.css",
+      "blob": "7b4fe3a5c016e154a58afb44a9dd96ebb32de07d"
+    },
+    {
+      "path": "styles/hk.less",
+      "blob": "c6642708f25d84ccd758a4626ef08ee458bbfac8"
+    },
+    {
+      "path": "system.json",
+      "blob": "7d90eed6938450cf3eca5e94619f819cae22c42d"
+    },
+    {
+      "path": "templates/actor-sheet.html",
+      "blob": "593d14a7e5aa4c7886abe258012fbc9b45942430"
+    },
+    {
+      "path": "templates/item-sheet.html",
+      "blob": "0b7adb796c131624552e1b995e745bf266caf57c"
+    },
+    {
+      "path": "templates/parts/item-sheet-armor.html",
+      "blob": "829a94326715d40ddee60445cc439f49befc3975"
+    },
+    {
+      "path": "templates/parts/item-sheet-charm.html",
+      "blob": "829a94326715d40ddee60445cc439f49befc3975"
     }
   ]
 }
