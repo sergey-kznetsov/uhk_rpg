@@ -243,6 +243,62 @@
     {
       "path": "templates/actor/partials/actor-items.hbs",
       "blob": "e8fe773cabe81a16a54c166cfac3ea6c97e02f81"
+    },
+    {
+      "path": "templates/actor/partials/actor-paths.hbs",
+      "blob": "41ce7a9d86f78e243d88d8a0e8445bab9fed8516"
+    },
+    {
+      "path": "templates/actor/partials/actor-proficiencies.hbs",
+      "blob": "aefb3adfabda547a0436e566ee79bf3bc04d136f"
+    },
+    {
+      "path": "templates/actor/partials/actor-rituals.hbs",
+      "blob": "f2fb0ff5709c2a1f63222940abb0cda21edb541a"
+    },
+    {
+      "path": "templates/actor/partials/actor-traits.hbs",
+      "blob": "fd84a17baee118635e51c4cbae9ccf0adddc8640"
+    },
+    {
+      "path": "templates/actor/partials/actor-weapon-arts.hbs",
+      "blob": "5372c4a093b56e37b20f459d3d69632e58f4c9d2"
+    },
+    {
+      "path": "templates/actor/partials/inventory/inventory-item-modifiers.hbs",
+      "blob": "a422f0dd68a7cb03defa01cb2774473c8fea0ef7"
+    },
+    {
+      "path": "templates/actor/partials/inventory/inventory-list-armor.hbs",
+      "blob": "497abfc9a172c56e7a1c71257857a221ebd1aa54"
+    },
+    {
+      "path": "templates/actor/partials/inventory/inventory-list-beltItems.hbs",
+      "blob": "d323595e9fdd819adc4b7f267e58256d3ad9b245"
+    },
+    {
+      "path": "templates/actor/partials/inventory/inventory-list-consumables.hbs",
+      "blob": "03398912700af38633c846f877968d6d9d46d578"
+    },
+    {
+      "path": "templates/actor/partials/inventory/inventory-list-misc.hbs",
+      "blob": "44d882b7f4ee6c13cdf3fcb88a297723c41261f9"
+    },
+    {
+      "path": "templates/actor/partials/inventory/inventory-list-shields.hbs",
+      "blob": "375be40dfbbf7e90c0772a03a904ebcbf485bbcf"
+    },
+    {
+      "path": "templates/actor/partials/inventory/inventory-list-tools.hbs",
+      "blob": "a03d53c7923d06f1eb72de647c5000f4f9e7e8c1"
+    },
+    {
+      "path": "templates/actor/partials/inventory/inventory-list-weapons.hbs",
+      "blob": "a070f2ea293c9ae77afed403f0dc8a75d26ae2e9"
+    },
+    {
+      "path": "templates/actor/partials/stats/editable-stat-card-max.hbs",
+      "blob": "1760bb140dc9d6344ad345d987309f5cd07a57fd"
     }
   ]
 }
