@@ -99,6 +99,26 @@
     {
       "path": "templates/parts/item-sheet-charm.html",
       "blob": "829a94326715d40ddee60445cc439f49befc3975"
+    },
+    {
+      "path": "templates/parts/item-sheet-equipment.html",
+      "blob": "3e7910ae6198826999aa0e0081247ca156ec9f84"
+    },
+    {
+      "path": "templates/parts/item-sheet-path.html",
+      "blob": "8c879326bb07d25ba6ba36efe9191c7eed9453fb"
+    },
+    {
+      "path": "templates/parts/item-sheet-technique.html",
+      "blob": "829a94326715d40ddee60445cc439f49befc3975"
+    },
+    {
+      "path": "templates/parts/item-sheet-trait.html",
+      "blob": "b9e44ea501f1526f63b8f8951ffcc5684125024f"
+    },
+    {
+      "path": "templates/parts/item-sheet-weapon-shield.html",
+      "blob": "829a94326715d40ddee60445cc439f49befc3975"
     }
   ]
 }
