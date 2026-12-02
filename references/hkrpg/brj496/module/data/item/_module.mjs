@@ -1,0 +1,14 @@
+export { default as UHkRpgItemBase } from "./templates/base-item.mjs";
+export { default as UHkRpgProficiency } from "./proficiency.mjs";
+export { default as UHkRpgTrait } from "./trait.mjs";
+export { default as UHkRpgPath } from "./path.mjs";
+export { default as UHkRpgWeapon } from "./weapon.mjs";
+export { default as UHkRpgShield } from "./shield.mjs";
+export { default as UHkRpgArmor } from "./armor.mjs";
+export { default as UHkRpgTool } from "./tool.mjs";
+export { default as UHkRpgConsumable } from "./consumable.mjs";
+export { default as UHkRpgTechnique } from "./technique.mjs";
+export { default as UHkRpgLoot } from "./loot.mjs";
+export { default as UHkRpgBeltItem } from "./beltItem.mjs";
+export { default as UHkRpgModifier } from "./modifier.mjs";
+export { default as UHkRpgCharm } from "./charm.mjs";

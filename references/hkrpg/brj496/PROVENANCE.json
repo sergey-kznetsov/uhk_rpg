@@ -83,6 +83,54 @@
     {
       "path": "module/u-hk-rpg.mjs",
       "blob": "c9f6a6caf50cc6e520e04ea67a1f219832143aaa"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "blob": "01017a566e1d691bb64e7c263564f395b4366597"
+    },
+    {
+      "path": "README.md",
+      "blob": "58a0976823e2b6874fd3737bea0715b0e2ba0790"
+    },
+    {
+      "path": "css/u-hk-rpg.css",
+      "blob": "706725e72454e57b16df3f5c110f3cdd02a64870"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "blob": "00835143f772ae9604c862bd958f684986aee803"
+    },
+    {
+      "path": "lang/en.json",
+      "blob": "274ea3ada738be17065b6cbb9df68f38abd1e067"
+    },
+    {
+      "path": "module/data/actor/_module.mjs",
+      "blob": "de80816be7461abd1b0bc6a414a373bc05f2be62"
+    },
+    {
+      "path": "module/data/base-model.mjs",
+      "blob": "a7b9af8c5a626ed484ff01af365968cf96a97467"
+    },
+    {
+      "path": "module/data/item/_module.mjs",
+      "blob": "6f603418e88e5aa9802d327c1167ff264e2b991d"
+    },
+    {
+      "path": "module/data/item/beltItem.mjs",
+      "blob": "3ce553d36613b1947669d3a987962c070e3f1b08"
+    },
+    {
+      "path": "module/data/item/loot.mjs",
+      "blob": "10fbaa501836ecf13eecc899d886dcb3f9f88468"
+    },
+    {
+      "path": "module/data/item/templates/base-item.mjs",
+      "blob": "1b4e55d2950961d2bc26654767e69c6c35969769"
+    },
+    {
+      "path": "module/data/item/tool.mjs",
+      "blob": "7d5ac4d362935d03bf2dd26d07e66468ea5f3828"
     }
   ]
 }
