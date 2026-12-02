@@ -187,6 +187,62 @@
     {
       "path": "src/scss/u-hk-rpg.scss",
       "blob": "0285922a4d753513a0bf174da5e609f99542d53e"
+    },
+    {
+      "path": "src/scss/utils/_colors.scss",
+      "blob": "fc43caba1f49832bf2e5f1f837914a3105dff657"
+    },
+    {
+      "path": "src/scss/utils/_mixins.scss",
+      "blob": "69dd2ad1aa046194a4007d9b1996e68d2ea99acf"
+    },
+    {
+      "path": "src/scss/utils/_typography.scss",
+      "blob": "0c4423407c639658230738237e8241e96bdae104"
+    },
+    {
+      "path": "src/scss/utils/_variables.scss",
+      "blob": "6d22f613da7a37c953e8726103fe638f94eaf6a3"
+    },
+    {
+      "path": "system.json",
+      "blob": "05456d25096d0cff5e3d6d203c26275daf80af37"
+    },
+    {
+      "path": "template.json",
+      "blob": "a457c0d63f6e2d77492a67884174cedcabc2595a"
+    },
+    {
+      "path": "templates/actor/actor-character-sheet.hbs",
+      "blob": "d6887e88151c45fea924a8372aa7fc086297a613"
+    },
+    {
+      "path": "templates/actor/actor-npc-sheet.hbs",
+      "blob": "6ac98e0b923d2403ca98cb171e8a40370f742ab8"
+    },
+    {
+      "path": "templates/actor/partials/actor-arcana.hbs",
+      "blob": "59738425733f5dfc41102db205ff509bd10cb262"
+    },
+    {
+      "path": "templates/actor/partials/actor-effects.hbs",
+      "blob": "c9c705c4a1b68653be0c4fa8ea54d3dcff6bbd67"
+    },
+    {
+      "path": "templates/actor/partials/actor-features.hbs",
+      "blob": "4da0290e7502534798ea85dfb742f59763c83691"
+    },
+    {
+      "path": "templates/actor/partials/actor-header.hbs",
+      "blob": "5fe9793957db9349397f65503aacf35d6aec36d8"
+    },
+    {
+      "path": "templates/actor/partials/actor-item-list.hbs",
+      "blob": "2315b8f9eb97e3d7efa6fd990e8942d3386773b5"
+    },
+    {
+      "path": "templates/actor/partials/actor-items.hbs",
+      "blob": "e8fe773cabe81a16a54c166cfac3ea6c97e02f81"
     }
   ]
 }
