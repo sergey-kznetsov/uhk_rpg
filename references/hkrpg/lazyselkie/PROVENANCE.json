@@ -1,0 +1,48 @@
+{
+  "repository": "LazySelkie/hollow-knight-rpg",
+  "commit": "7e67b68044e52ea7df236216ac8fc36669edcbed",
+  "license": "MIT",
+  "mode": "REFERENCE_ONLY",
+  "files": [
+    {
+      "path": "LICENSE.txt",
+      "blob": "740121c968f6d9a46eb6a69fad9cd6bb244ecf04"
+    },
+    {
+      "path": "module/actor.js",
+      "blob": "4f5514de5d2e63cc1dca17bbe0d3f537bf3599dc"
+    },
+    {
+      "path": "module/actor-sheet.js",
+      "blob": "91e7497c31e662369ff0af7ba1b6a13045de7e29"
+    },
+    {
+      "path": "module/helper.js",
+      "blob": "839a1013fda91774676a420b1077514adb0053e3"
+    },
+    {
+      "path": "module/hk.js",
+      "blob": "0572e05c0256aed8458275dd4a302570c5b6c791"
+    },
+    {
+      "path": "module/item.js",
+      "blob": "40d1c3d49b0e55b43163326dc0781fe1c515be8e"
+    },
+    {
+      "path": "module/item-sheet.js",
+      "blob": "e60f68fd65f8fa4938af79384b5642ba4a2ebfa7"
+    },
+    {
+      "path": "module/token.js",
+      "blob": "528316a11b02f6ec0b94f7c0de5a66cad1609213"
+    },
+    {
+      "path": "module/constants.js",
+      "blob": "f2f79f658bbffe99119a8f4e1a9491c37755b01c"
+    },
+    {
+      "path": "template.json",
+      "blob": "cccb6a811a6c883199e90c0db5a56f2d109ea24f"
+    }
+  ]
+}
