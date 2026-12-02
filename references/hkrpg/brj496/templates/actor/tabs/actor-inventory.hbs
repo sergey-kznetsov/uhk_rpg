@@ -1,0 +1,43 @@
+{{!-- TODO: Actor's inventory --}}
+<div>
+    Geo: {{system.geo.value}}
+</div>
+<div>
+    Carried Bulk: {{system.bulk}} {{!-- TODO: This bulk here should be the combined bulk of the carried/equipped items --}}
+</div>
+<div>
+    Load: {{system.secondaryAttributes.load.value}}
+</div>
+<div>
+    Belt Size: {{system.secondaryAttributes.beltSize.value}}
+</div>
+<ol class="items-list">
+    {{!-- Weapons --}}
+
+    {{>"systems/u-hk-rpg/templates/actor/partials/inventory/inventory-list-weapons.hbs"}}
+
+    {{!-- Shields --}}
+
+    {{>"systems/u-hk-rpg/templates/actor/partials/inventory/inventory-list-shields.hbs"}}
+
+    {{!-- Armor --}}
+
+    {{>"systems/u-hk-rpg/templates/actor/partials/inventory/inventory-list-armor.hbs"}}
+
+    {{!-- Belt Items --}}
+
+    {{>"systems/u-hk-rpg/templates/actor/partials/inventory/inventory-list-beltItems.hbs"}}
+
+    {{!-- Consumables --}}
+
+    {{>"systems/u-hk-rpg/templates/actor/partials/inventory/inventory-list-consumables.hbs"}}
+
+    {{!-- Tools --}}
+
+    {{>"systems/u-hk-rpg/templates/actor/partials/inventory/inventory-list-tools.hbs"}}
+
+    {{!-- Other (Treasures/Collectibles) --}}
+
+    {{>"systems/u-hk-rpg/templates/actor/partials/inventory/inventory-list-misc.hbs"}}
+
+</ol>

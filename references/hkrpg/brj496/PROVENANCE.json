@@ -299,6 +299,62 @@
     {
       "path": "templates/actor/partials/stats/editable-stat-card-max.hbs",
       "blob": "1760bb140dc9d6344ad345d987309f5cd07a57fd"
+    },
+    {
+      "path": "templates/actor/partials/stats/editable-stat-card.hbs",
+      "blob": "a9375ca96ac3bb6df857db6cbfaf3c5166799c5a"
+    },
+    {
+      "path": "templates/actor/partials/stats/rollable-stat-card.hbs",
+      "blob": "b53857cacfc24cc066d6185aceb8af17f9405802"
+    },
+    {
+      "path": "templates/actor/partials/stats/stat-card.hbs",
+      "blob": "28da01585134043602c943cb17e229380f01e0ee"
+    },
+    {
+      "path": "templates/actor/tabs/actor-attributesAndProficiencies.hbs",
+      "blob": "995560923b7131732725d8b64728c2efb317ccc0"
+    },
+    {
+      "path": "templates/actor/tabs/actor-biography.hbs",
+      "blob": "015ef3f7f4ef5df1974fd8c5f890828d28c15dc6"
+    },
+    {
+      "path": "templates/actor/tabs/actor-combat.hbs",
+      "blob": "3b3c7c0e87ce0661fdb37edf8ec87c2f3e083281"
+    },
+    {
+      "path": "templates/actor/tabs/actor-details.hbs",
+      "blob": "9542c82e804308335e790f459bca01b5cde66375"
+    },
+    {
+      "path": "templates/actor/tabs/actor-inventory.hbs",
+      "blob": "8baf6f77ca63238feafd1161dea0c31e4996629a"
+    },
+    {
+      "path": "templates/actor/tabs/actor-notes.hbs",
+      "blob": "8ef4e8429c0f4b57ee41921919b4a498d5ef50d2"
+    },
+    {
+      "path": "templates/actor/tabs/actor-paths.hbs",
+      "blob": "b80d62450e92472da1979f3e2aa051f16c268dc9"
+    },
+    {
+      "path": "templates/actor/tabs/actor-techniques.hbs",
+      "blob": "967ae302e4c577d1a1dff270554de1997262e26f"
+    },
+    {
+      "path": "templates/actor/tabs/actor-traitsAndPaths.hbs",
+      "blob": "d057c210a6642bec70e5e3704ecc7249967cb3e4"
+    },
+    {
+      "path": "templates/item/item-armor-sheet.hbs",
+      "blob": "2440a5024260f211d77190f99311fa0b0af4e8b1"
+    },
+    {
+      "path": "templates/item/item-beltItem-sheet.hbs",
+      "blob": "0dd1acf79e54b4e62bac28c93141e5319d831722"
     }
   ]
 }
