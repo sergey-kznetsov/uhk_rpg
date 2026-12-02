@@ -1,0 +1,20 @@
+{
+  "repository": "bcdice/BCDice",
+  "commit": "8034de791014ca134a7b46e96e4604b59078e2c0",
+  "license": "BSD-3-Clause",
+  "mode": "REFERENCE_ONLY",
+  "files": [
+    {
+      "path": "LICENSE",
+      "blob": "9e3bc5ce9de653ccd4f9060aa1644e9cb343ba92"
+    },
+    {
+      "path": "lib/bcdice/game_system/TheUnofficialHollowKnightRPG.rb",
+      "blob": "07e4a9b78b87d5cbd093a99853711f62b734bdea"
+    },
+    {
+      "path": "test/data/TheUnofficialHollowKnightRPG.toml",
+      "blob": "c87f6f1824610916334fa1981a9ced8fdfa0b33c"
+    }
+  ]
+}
