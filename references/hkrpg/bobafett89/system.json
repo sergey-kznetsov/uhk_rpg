@@ -1,0 +1,61 @@
+{
+  "id": "hkrpg",
+  "title": "The Unofficial FoundryVTT system for The Unofficial Hollow Knight RPG",
+  "description": "A system for playing The Unofficial Hollow Knight RPG in FoundryVTT. The original system was made by HKRPG Team. Work in progress.",
+  "version": "0.3",
+  "compatibility": {
+    "minimum": 12,
+    "verified": "12.330"
+  },
+  "authors": [{"name": "Boba"}],
+  "url": "https://github.com/Bobafett89/UnofficialHKrpg",
+  "manifest": "https://raw.githubusercontent.com/Bobafett89/UnofficialHKrpg/master/system.json",
+  "download": "https://github.com/Bobafett89/UnofficialHKrpg/releases/download/version-0.3/hkrpg.zip",
+  "esmodules": ["hkrpg.mjs"],
+  "documentTypes": {
+  "Actor": {
+    "Bug": {}
+  },
+  "Item": {
+    "Weapon": {},
+    "Shield": {},
+    "ArcaneFoci": {},
+    "Armor": {},
+    "Food": {},
+    "Potion": {},
+    "Flask": {},
+    "Poison": {},
+    "Trap": {},
+    "Tool": {},
+    "BeltItem": {},
+    "Other": {},
+    "Charm": {},
+    "Trait": {},
+    "Proficiency": {},
+    "Path": {},
+    "Arcana": {},
+    "Art": {},
+    "AttrBonus": {}
+  },
+  "ActiveEffect": {
+    "ActorEffect": {},
+    "SlotEffect": {}
+  }
+  },
+  "styles": ["css/hkrpgStyle.css"],
+  "grid": {
+    "distance": 1,
+    "units": "square"
+  },
+  "languages": [
+  {
+    "lang": "en",
+    "name": "English",
+    "path": "languages/en.json"
+  },
+  {
+    "lang": "ru",
+    "name": "Русский",
+    "path": "languages/ru.json"
+  }]
+}

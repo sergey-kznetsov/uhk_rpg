@@ -1,0 +1,48 @@
+{
+  "repository": "Bobafett89/UnofficialHKrpg",
+  "commit": "b2d8c178f54e0ad4f77dc255408c0454144ec117",
+  "license": "MIT",
+  "mode": "REFERENCE_ONLY",
+  "files": [
+    {
+      "path": "LICENSE.txt",
+      "blob": "4afcb0652a7c4b8ef24a82b35187ae2f587e176a"
+    },
+    {
+      "path": "hkrpg.mjs",
+      "blob": "a309940f41730e558a5a4cc2c41254bd29f5fe2e"
+    },
+    {
+      "path": "documents/hkrpgActorSheet.mjs",
+      "blob": "c77a3ef3c2bfed0329064c56e29d593977dcdeee"
+    },
+    {
+      "path": "documents/hkrpgActors.mjs",
+      "blob": "2ef7d1d84d0814d18d6eff1afb3169edf26e95c0"
+    },
+    {
+      "path": "documents/hkrpgEffectSheet.mjs",
+      "blob": "62a5d5d34c9adc6331b5e507ec6ac85a2aefc25a"
+    },
+    {
+      "path": "documents/hkrpgEffects.mjs",
+      "blob": "50e6b7d237f04b7e22b27ac89ddb7e59fe6ca181"
+    },
+    {
+      "path": "documents/hkrpgItemSheet.mjs",
+      "blob": "040e980df832d5afe80d55b18ed75c51cd0d4cea"
+    },
+    {
+      "path": "documents/hkrpgItems.mjs",
+      "blob": "6b8d22dd9a8163a2d17da3b3a8b62423af6f4df7"
+    },
+    {
+      "path": "modules/Templates.mjs",
+      "blob": "efa6ef557c4f99c5d537c0392396220b2ef1c7aa"
+    },
+    {
+      "path": "system.json",
+      "blob": "e53c08c5592bb0b78e09b0d607dd6f713e954bb6"
+    }
+  ]
+}
