@@ -99,6 +99,62 @@
     {
       "path": "templates/EquipmentSheets/CharmSheet.hbs",
       "blob": "e7d320347e7356c0e9ea4a61594cc637da69a5d5"
+    },
+    {
+      "path": "templates/EquipmentSheets/FlaskSheet.hbs",
+      "blob": "2a6a82d00c40b296982b66d9dbe9924322df27cb"
+    },
+    {
+      "path": "templates/EquipmentSheets/FoodSheet.hbs",
+      "blob": "cc59bf2ecab21662c7b2d9e35e26e402bab1770d"
+    },
+    {
+      "path": "templates/EquipmentSheets/OtherSheet.hbs",
+      "blob": "b2ba5f23a624aeb96edbb2a8f30f22e8e483505a"
+    },
+    {
+      "path": "templates/EquipmentSheets/PoisonSheet.hbs",
+      "blob": "7a1e0e22a0f73d90b9969608c9aec9e48faa9063"
+    },
+    {
+      "path": "templates/EquipmentSheets/PotionSheet.hbs",
+      "blob": "af8dacdc7869d6b44f39e5952cb6c12538abf323"
+    },
+    {
+      "path": "templates/EquipmentSheets/ShieldSheet.hbs",
+      "blob": "2aa41ee8f2bcf06e69073d4e08a532894981c4dc"
+    },
+    {
+      "path": "templates/EquipmentSheets/ToolSheet.hbs",
+      "blob": "93b2eecf3291d0095d7225773382b7b537fca1b6"
+    },
+    {
+      "path": "templates/EquipmentSheets/TrapSheet.hbs",
+      "blob": "7bd83876b9779de456d1b34bc71419a66008d0cb"
+    },
+    {
+      "path": "templates/EquipmentSheets/WeaponSheet.hbs",
+      "blob": "bf3261f27e8b5c2e801ef68ca2a312d08a6d10a7"
+    },
+    {
+      "path": "templates/SkillsSheets/ArcanaSheet.hbs",
+      "blob": "53d209af5bf2084f61734b7b0a1879accbd66661"
+    },
+    {
+      "path": "templates/SkillsSheets/ArtSheet.hbs",
+      "blob": "8183135f40e7ab9dfa2015de627037ed31b3baff"
+    },
+    {
+      "path": "templates/SkillsSheets/PathSheet.hbs",
+      "blob": "efe3327819b85e4b8426b7dbce0161f89e547f8e"
+    },
+    {
+      "path": "templates/SkillsSheets/ProfSheet.hbs",
+      "blob": "113faeb9c990b1d33106e7eb92bcb0a3c9ad05b2"
+    },
+    {
+      "path": "templates/SkillsSheets/TraitSheet.hbs",
+      "blob": "24638d9d7cc74d128970edf2a50172e3a0b4d2c6"
     }
   ]
 }
