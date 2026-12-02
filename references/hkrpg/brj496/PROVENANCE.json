@@ -355,6 +355,62 @@
     {
       "path": "templates/item/item-beltItem-sheet.hbs",
       "blob": "0dd1acf79e54b4e62bac28c93141e5319d831722"
+    },
+    {
+      "path": "templates/item/item-charm-sheet.hbs",
+      "blob": "a9466bbea40510797d75318ee65e719b8a34a0cc"
+    },
+    {
+      "path": "templates/item/item-consumable-sheet.hbs",
+      "blob": "cb36e0b4cc70d705e1f4701b0b22630a348fd071"
+    },
+    {
+      "path": "templates/item/item-item-sheet.hbs",
+      "blob": "8660ab4f942d45d9af195db51d7b0096486ea55e"
+    },
+    {
+      "path": "templates/item/item-loot-sheet.hbs",
+      "blob": "54635edd91fb27e3c549cf0ea2ec64f6867960dd"
+    },
+    {
+      "path": "templates/item/item-modifier-sheet.hbs",
+      "blob": "eb668715f6c9876840dcc725ec176a5392d5a2d7"
+    },
+    {
+      "path": "templates/item/item-path-sheet.hbs",
+      "blob": "0d7b35bff1902e7941a00aa59a9d768151509744"
+    },
+    {
+      "path": "templates/item/item-proficiency-sheet.hbs",
+      "blob": "ca749a1b81460d81cb81a1c63ed9492972918507"
+    },
+    {
+      "path": "templates/item/item-sheet.hbs",
+      "blob": "e392bf5afa5e29ecbe053b0a1efbdb3e54e0356f"
+    },
+    {
+      "path": "templates/item/item-shield-sheet.hbs",
+      "blob": "65f3ad3123b6284e2cb0cae85fd7cd961e2083d0"
+    },
+    {
+      "path": "templates/item/item-technique-sheet.hbs",
+      "blob": "d46f94c77cce2030df25551ede9e73732a3b2934"
+    },
+    {
+      "path": "templates/item/item-tool-sheet.hbs",
+      "blob": "2e51eda21289fe43b56904a118f3eedf1b20f0a9"
+    },
+    {
+      "path": "templates/item/item-trait-sheet.hbs",
+      "blob": "f4537101e2e57d91bbb344d0b13f880e60ea7532"
+    },
+    {
+      "path": "templates/item/item-weapon-sheet.hbs",
+      "blob": "6d406eb790ff4b0ef0d8ec3c77711cffc4eef9ce"
+    },
+    {
+      "path": "templates/item/parts/item-effects.hbs",
+      "blob": "b16386c3e3ebb63c41bceb066a181b379f32db19"
     }
   ]
 }
