@@ -19,7 +19,7 @@
       "license": "MIT",
       "mode": "SNAPSHOT",
       "foundry": "11",
-      "count": 20,
+      "count": 102,
       "mechanics": {
         "actor": [
           "module/data/actor/templates/base-actor.mjs",
@@ -50,7 +50,9 @@
           "module/sheets/actor-sheet.mjs",
           "module/sheets/item-sheet.mjs"
         ]
-      }
+      },
+      "upstreamSubmodule": "references/upstream/brj496",
+      "checkoutPolicy": "Explicit local checkout for inspection only; do not redistribute LINK_ONLY materials, execute upstream, or import into live worlds."
     },
     {
       "id": "bobafett89",
@@ -59,7 +61,7 @@
       "license": "MIT",
       "mode": "SNAPSHOT",
       "foundry": "12",
-      "count": 10,
+      "count": 38,
       "mechanics": {
         "actor": [
           "documents/hkrpgActors.mjs"
@@ -79,7 +81,9 @@
           "hkrpg.mjs",
           "system.json"
         ]
-      }
+      },
+      "upstreamSubmodule": "references/upstream/bobafett89",
+      "checkoutPolicy": "Explicit local checkout for inspection only; do not redistribute LINK_ONLY materials, execute upstream, or import into live worlds."
     },
     {
       "id": "lazyselkie",
@@ -88,7 +92,7 @@
       "license": "MIT",
       "mode": "SNAPSHOT",
       "foundry": "10",
-      "count": 10,
+      "count": 29,
       "mechanics": {
         "actor": [
           "module/actor.js",
@@ -106,7 +110,9 @@
         "items": [
           "module/item.js"
         ]
-      }
+      },
+      "upstreamSubmodule": "references/upstream/lazyselkie",
+      "checkoutPolicy": "Explicit local checkout for inspection only; do not redistribute LINK_ONLY materials, execute upstream, or import into live worlds."
     },
     {
       "id": "bcdice",
@@ -149,7 +155,9 @@
           "module/sheets/bug-sheet.mjs",
           "templates/actors/bug-sheet.hbs"
         ]
-      }
+      },
+      "upstreamSubmodule": "references/upstream/rose",
+      "checkoutPolicy": "Explicit local checkout for inspection only; do not redistribute LINK_ONLY materials, execute upstream, or import into live worlds."
     },
     {
       "id": "daniil",
@@ -189,7 +197,9 @@
           "tests/roll-pool.test.js",
           "tests/chat-reroll.test.js"
         ]
-      }
+      },
+      "upstreamSubmodule": "references/upstream/daniil",
+      "checkoutPolicy": "Explicit local checkout for inspection only; do not redistribute LINK_ONLY materials, execute upstream, or import into live worlds."
     },
     {
       "id": "wishtoon",
@@ -204,7 +214,9 @@
           "fvtt-Actor-template-3wTksSztvfnl8ZRf.json",
           "fvtt-Actor-template-npc-pjMrwbUgCwhGZo1G.json"
         ]
-      }
+      },
+      "upstreamSubmodule": "references/upstream/wishtoon",
+      "checkoutPolicy": "Explicit local checkout for inspection only; do not redistribute LINK_ONLY materials, execute upstream, or import into live worlds."
     },
     {
       "id": "dice-sim",
@@ -216,7 +228,9 @@
         "simulation": [
           "diceroller.py"
         ]
-      }
+      },
+      "upstreamSubmodule": "references/upstream/dice-sim",
+      "checkoutPolicy": "Explicit local checkout for inspection only; do not redistribute LINK_ONLY materials, execute upstream, or import into live worlds."
     },
     {
       "id": "lazyselkie-ru",
@@ -228,7 +242,13 @@
         "documentation": [
           "README.rst"
         ]
-      }
+      },
+      "upstreamSubmodule": "references/upstream/lazyselkie-ru",
+      "checkoutPolicy": "Explicit local checkout for inspection only; do not redistribute LINK_ONLY materials, execute upstream, or import into live worlds."
     }
-  ]
+  ],
+  "inventory": "references/hkrpg/INVENTORY.json",
+  "gameMaterials": "references/hkrpg/GAME_MATERIALS.md",
+  "fullUpstreamCheckout": "references/upstream/ (gitlinks; not vendored)",
+  "scope": "Source, templates, settings, localization, content/pack and release inventory; no automatic installation"
 }

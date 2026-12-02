@@ -19,7 +19,7 @@
 ## Карточки источников
 
 ### brj496/UHkRPG
-SNAPSHOT · MIT · Foundry 11 · 20 исходных файлов (включая лицензию) · [upstream @ 1fcb499](https://github.com/brj496/UHkRPG/tree/1fcb4998594c4b3eb4012afffba697609e7c2625).
+SNAPSHOT · MIT · Foundry 11 · 102 исходных файла (включая лицензию) · [upstream @ 1fcb499](https://github.com/brj496/UHkRPG/tree/1fcb4998594c4b3eb4012afffba697609e7c2625).
 [Происхождение](./brj496/PROVENANCE.json).
 - actor: [module/data/actor/templates/base-actor.mjs](./brj496/module/data/actor/templates/base-actor.mjs); [module/data/actor/character.mjs](./brj496/module/data/actor/character.mjs); [module/data/actor/npc.mjs](./brj496/module/data/actor/npc.mjs).
 - items: [module/data/item/weapon.mjs](./brj496/module/data/item/weapon.mjs); [module/data/item/armor.mjs](./brj496/module/data/item/armor.mjs); [module/data/item/shield.mjs](./brj496/module/data/item/shield.mjs); [module/data/item/charm.mjs](./brj496/module/data/item/charm.mjs); [module/data/item/consumable.mjs](./brj496/module/data/item/consumable.mjs); [module/data/item/modifier.mjs](./brj496/module/data/item/modifier.mjs).
@@ -29,7 +29,7 @@ SNAPSHOT · MIT · Foundry 11 · 20 исходных файлов (включа�
 - ui: [module/sheets/actor-sheet.mjs](./brj496/module/sheets/actor-sheet.mjs); [module/sheets/item-sheet.mjs](./brj496/module/sheets/item-sheet.mjs).
 
 ### Bobafett89/UnofficialHKrpg
-SNAPSHOT · MIT · Foundry 12 · 10 исходных файлов (включая лицензию) · [upstream @ b2d8c17](https://github.com/Bobafett89/UnofficialHKrpg/tree/b2d8c178f54e0ad4f77dc255408c0454144ec117).
+SNAPSHOT · MIT · Foundry 12 · 38 исходных файлов (включая лицензию) · [upstream @ b2d8c17](https://github.com/Bobafett89/UnofficialHKrpg/tree/b2d8c178f54e0ad4f77dc255408c0454144ec117).
 [Происхождение](./bobafett89/PROVENANCE.json).
 - actor: [documents/hkrpgActors.mjs](./bobafett89/documents/hkrpgActors.mjs).
 - items: [documents/hkrpgItems.mjs](./bobafett89/documents/hkrpgItems.mjs).
@@ -38,7 +38,7 @@ SNAPSHOT · MIT · Foundry 12 · 10 исходных файлов (включа�
 - initialization: [hkrpg.mjs](./bobafett89/hkrpg.mjs); [system.json](./bobafett89/system.json).
 
 ### LazySelkie/hollow-knight-rpg
-SNAPSHOT · MIT · Foundry 10 · 10 исходных файлов (включая лицензию) · [upstream @ 7e67b68](https://github.com/LazySelkie/hollow-knight-rpg/tree/7e67b68044e52ea7df236216ac8fc36669edcbed).
+SNAPSHOT · MIT · Foundry 10 · 29 исходных файлов (включая лицензию) · [upstream @ 7e67b68](https://github.com/LazySelkie/hollow-knight-rpg/tree/7e67b68044e52ea7df236216ac8fc36669edcbed).
 [Происхождение](./lazyselkie/PROVENANCE.json).
 - actor: [module/actor.js](./lazyselkie/module/actor.js); [template.json](./lazyselkie/template.json).
 - rolls: [module/helper.js](./lazyselkie/module/helper.js); [module/actor.js](./lazyselkie/module/actor.js).
@@ -91,3 +91,7 @@ Rose: в actor.mjs магический урон обходит ПУ, сон н�
 2. Сверить формулу, стоимость, цели, исключения и порядок действий по книге RUS v1.8/утверждённым дополнениям, фиксировать страницу. При расхождении книга/согласованный HOME RULE важнее доноров.
 3. Выбрать минимальный подход: LINK_ONLY — собственная реализация идеи, не копирование выражения кода; MIT/BSD — сохранять notices и происхождение в основном репозитории. Записать источник, commit, путь, лицензию, решение, тесты, известные пробелы.
 4. Реализовать только в hk-rpg-foundry/main. Сохранять system.id, UUID, мир, утверждённый контент, права, существующие механики; не использовать чужой runtime или манифест. Тестировать отдельно, не запускать GitHub Actions. Не объявлять донорскую запись внедрённой до проверки.
+
+## Расширенный каталог (02.12.2026)
+
+[Игровые материалы, настройки, паки, миры, НИПы и релизы](GAME_MATERIALS.md) · [полная пофайловая опись upstream](INVENTORY.json). Для восьми HKRPG-репозиториев добавлены закреплённые Git submodules в `references/upstream/`: доступ к полным оригиналам без перепубликации их файлов. Снимки MIT/BSD расширены; при поиске механик сначала обращаться к ним, затем к full upstream по необходимости.

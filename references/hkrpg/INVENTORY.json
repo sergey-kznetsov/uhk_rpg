@@ -1,0 +1,2178 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "sources": [
+    {
+      "id": "brj496",
+      "repository": "brj496/UHkRPG",
+      "commit": "1fcb4998594c4b3eb4012afffba697609e7c2625",
+      "scope": "FULL_PINNED_TREE",
+      "files": [
+        {
+          "path": ".gitignore",
+          "bytes": 72,
+          "blob": "0bc040186dbc623e04150d30ccf1fafa9f969bdf"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "bytes": 52,
+          "blob": "01017a566e1d691bb64e7c263564f395b4366597"
+        },
+        {
+          "path": "LICENSE.txt",
+          "bytes": 1136,
+          "blob": "ac1217bf5cac4e998b2468dd32b003cf24ba448e"
+        },
+        {
+          "path": "README.md",
+          "bytes": 411,
+          "blob": "58a0976823e2b6874fd3737bea0715b0e2ba0790"
+        },
+        {
+          "path": "assets/anvil-impact.png",
+          "bytes": 17870,
+          "blob": "b6a6f43aa8ceedd2cb7bbfee1ffa52514b92cd2d"
+        },
+        {
+          "path": "css/u-hk-rpg.css",
+          "bytes": 11370,
+          "blob": "706725e72454e57b16df3f5c110f3cdd02a64870"
+        },
+        {
+          "path": "eslint.config.mjs",
+          "bytes": 157,
+          "blob": "00835143f772ae9604c862bd958f684986aee803"
+        },
+        {
+          "path": "lang/en.json",
+          "bytes": 11202,
+          "blob": "274ea3ada738be17065b6cbb9df68f38abd1e067"
+        },
+        {
+          "path": "lib/some-lib/some-lib.css",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "lib/some-lib/some-lib.min.js",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "module/data/actor/_module.mjs",
+          "bytes": 183,
+          "blob": "de80816be7461abd1b0bc6a414a373bc05f2be62"
+        },
+        {
+          "path": "module/data/actor/character.mjs",
+          "bytes": 1995,
+          "blob": "7600e7e75c6f5fe37047278007c9b5b27a72fcc9"
+        },
+        {
+          "path": "module/data/actor/npc.mjs",
+          "bytes": 574,
+          "blob": "05222c2b56a619f161be72759c4e0e1bb6d39dba"
+        },
+        {
+          "path": "module/data/actor/templates/base-actor.mjs",
+          "bytes": 4361,
+          "blob": "2ade5a6c2d39d124913b6e741f2868e868772d1d"
+        },
+        {
+          "path": "module/data/base-model.mjs",
+          "bytes": 552,
+          "blob": "a7b9af8c5a626ed484ff01af365968cf96a97467"
+        },
+        {
+          "path": "module/data/item/_module.mjs",
+          "bytes": 812,
+          "blob": "6f603418e88e5aa9802d327c1167ff264e2b991d"
+        },
+        {
+          "path": "module/data/item/armor.mjs",
+          "bytes": 1093,
+          "blob": "673264017784dcac48608de983620115bd69201e"
+        },
+        {
+          "path": "module/data/item/beltItem.mjs",
+          "bytes": 481,
+          "blob": "3ce553d36613b1947669d3a987962c070e3f1b08"
+        },
+        {
+          "path": "module/data/item/charm.mjs",
+          "bytes": 1196,
+          "blob": "1dd8d393511f5be26a3ee67b68e412bb93b3e2af"
+        },
+        {
+          "path": "module/data/item/consumable.mjs",
+          "bytes": 3425,
+          "blob": "dc5e88e9b6297b8dd0eb656d8265be06c7f983bf"
+        },
+        {
+          "path": "module/data/item/loot.mjs",
+          "bytes": 602,
+          "blob": "10fbaa501836ecf13eecc899d886dcb3f9f88468"
+        },
+        {
+          "path": "module/data/item/modifier.mjs",
+          "bytes": 375,
+          "blob": "a9dd97c207194c2ce2f1df2ec1fd79a10b22ea60"
+        },
+        {
+          "path": "module/data/item/path.mjs",
+          "bytes": 2417,
+          "blob": "78b4abd2c2c1f069108f1f75d0c499fe7679f4dc"
+        },
+        {
+          "path": "module/data/item/proficiency.mjs",
+          "bytes": 760,
+          "blob": "d96d26a7a420cf17e0279470d0404bc30d725b2d"
+        },
+        {
+          "path": "module/data/item/shield.mjs",
+          "bytes": 1053,
+          "blob": "18b00aa4c005bc8ff3508032578b5440086531e9"
+        },
+        {
+          "path": "module/data/item/technique.mjs",
+          "bytes": 2180,
+          "blob": "5d8fb846bda6d21bcda4a5983ea3f6ee2043d998"
+        },
+        {
+          "path": "module/data/item/templates/base-item.mjs",
+          "bytes": 723,
+          "blob": "1b4e55d2950961d2bc26654767e69c6c35969769"
+        },
+        {
+          "path": "module/data/item/tool.mjs",
+          "bytes": 685,
+          "blob": "7d5ac4d362935d03bf2dd26d07e66468ea5f3828"
+        },
+        {
+          "path": "module/data/item/trait.mjs",
+          "bytes": 1595,
+          "blob": "f806c0261e7243d2f0db58f8543ec486519c47cd"
+        },
+        {
+          "path": "module/data/item/weapon.mjs",
+          "bytes": 5621,
+          "blob": "d46b7cea4bcfa31f621a66879077d7189651e46e"
+        },
+        {
+          "path": "module/data/utils/consumable-fields.mjs",
+          "bytes": 335,
+          "blob": "7642fc8c52905681efbd37859baf0c1640b394ca"
+        },
+        {
+          "path": "module/data/utils/fields.mjs",
+          "bytes": 1145,
+          "blob": "b56d920ca41a0de2a4cc9b147b74007bc43989f1"
+        },
+        {
+          "path": "module/documents/actor.mjs",
+          "bytes": 2355,
+          "blob": "0a7e0dca4161c85424d77af418c50df9b0d434a9"
+        },
+        {
+          "path": "module/documents/item.mjs",
+          "bytes": 2895,
+          "blob": "7a72abf9ddcef9cbab432d7dbdb9f8c015e141fa"
+        },
+        {
+          "path": "module/helpers/config.mjs",
+          "bytes": 9120,
+          "blob": "e645466feda9640e6b89a14f8788e3d11b22e2c6"
+        },
+        {
+          "path": "module/helpers/effects.mjs",
+          "bytes": 2519,
+          "blob": "4f999aadb4b30e8ecd228277b956c724de2a81b3"
+        },
+        {
+          "path": "module/helpers/templates.mjs",
+          "bytes": 2686,
+          "blob": "32c7c8c02a0b2ae50a60465d715d505fcd16a5aa"
+        },
+        {
+          "path": "module/sheets/actor-sheet.mjs",
+          "bytes": 13255,
+          "blob": "b4651e279cc5e15bd45e46790f4123dabbd1a54a"
+        },
+        {
+          "path": "module/sheets/item-sheet.mjs",
+          "bytes": 15921,
+          "blob": "fa55b05dcacbe6696a31e12a1913c61aa7c9c1c3"
+        },
+        {
+          "path": "module/u-hk-rpg.mjs",
+          "bytes": 9548,
+          "blob": "c9f6a6caf50cc6e520e04ea67a1f219832143aaa"
+        },
+        {
+          "path": "module/utils.mjs",
+          "bytes": 1937,
+          "blob": "16b15cded321cb176e5dfd1718e61990955b724a"
+        },
+        {
+          "path": "package-lock.json",
+          "bytes": 158235,
+          "blob": "7acc456d1a0f83d60462ed3f42e41827719b6f7a"
+        },
+        {
+          "path": "package.json",
+          "bytes": 702,
+          "blob": "207eba7eaaa3c6addf70b8c28ca6308861477579"
+        },
+        {
+          "path": "packs/.gitattributes",
+          "bytes": 10,
+          "blob": "23d6d8277b0d882f08ddd8e441f2b78eecfee39e"
+        },
+        {
+          "path": "src/scss/components/_effects.scss",
+          "bytes": 244,
+          "blob": "4c3b2c77764443f2574bf0c9a24a53cb1fffd10d"
+        },
+        {
+          "path": "src/scss/components/_forms.scss",
+          "bytes": 5304,
+          "blob": "cf9a5b048ca8704bbe6f6f0c325e7c88f6e236bb"
+        },
+        {
+          "path": "src/scss/components/_items.scss",
+          "bytes": 2724,
+          "blob": "869cf21131cbc613fa603e6f4dc7d43540e19d7d"
+        },
+        {
+          "path": "src/scss/components/_resource.scss",
+          "bytes": 40,
+          "blob": "5c9b9100b1932ea9d112d75257d5805bf1b26da7"
+        },
+        {
+          "path": "src/scss/global/_flex.scss",
+          "bytes": 622,
+          "blob": "a5a5666b7faba3284fe2fdcbcd88749ef5c8ed49"
+        },
+        {
+          "path": "src/scss/global/_grid.scss",
+          "bytes": 2099,
+          "blob": "16839df7e7e74da57d6d53de446e11c0a4ac41d2"
+        },
+        {
+          "path": "src/scss/global/_window.scss",
+          "bytes": 156,
+          "blob": "97581e5b06a29fffe7bb6e003a2b88e691038fd0"
+        },
+        {
+          "path": "src/scss/u-hk-rpg.scss",
+          "bytes": 555,
+          "blob": "0285922a4d753513a0bf174da5e609f99542d53e"
+        },
+        {
+          "path": "src/scss/utils/_colors.scss",
+          "bytes": 102,
+          "blob": "fc43caba1f49832bf2e5f1f837914a3105dff657"
+        },
+        {
+          "path": "src/scss/utils/_mixins.scss",
+          "bytes": 201,
+          "blob": "69dd2ad1aa046194a4007d9b1996e68d2ea99acf"
+        },
+        {
+          "path": "src/scss/utils/_typography.scss",
+          "bytes": 75,
+          "blob": "0c4423407c639658230738237e8241e96bdae104"
+        },
+        {
+          "path": "src/scss/utils/_variables.scss",
+          "bytes": 92,
+          "blob": "6d22f613da7a37c953e8726103fe638f94eaf6a3"
+        },
+        {
+          "path": "system.json",
+          "bytes": 3308,
+          "blob": "05456d25096d0cff5e3d6d203c26275daf80af37"
+        },
+        {
+          "path": "template.json",
+          "bytes": 220,
+          "blob": "a457c0d63f6e2d77492a67884174cedcabc2595a"
+        },
+        {
+          "path": "templates/actor/actor-character-sheet.hbs",
+          "bytes": 2195,
+          "blob": "d6887e88151c45fea924a8372aa7fc086297a613"
+        },
+        {
+          "path": "templates/actor/actor-npc-sheet.hbs",
+          "bytes": 3881,
+          "blob": "6ac98e0b923d2403ca98cb171e8a40370f742ab8"
+        },
+        {
+          "path": "templates/actor/partials/actor-arcana.hbs",
+          "bytes": 2065,
+          "blob": "59738425733f5dfc41102db205ff509bd10cb262"
+        },
+        {
+          "path": "templates/actor/partials/actor-effects.hbs",
+          "bytes": 2231,
+          "blob": "c9c705c4a1b68653be0c4fa8ea54d3dcff6bbd67"
+        },
+        {
+          "path": "templates/actor/partials/actor-features.hbs",
+          "bytes": 1630,
+          "blob": "4da0290e7502534798ea85dfb742f59763c83691"
+        },
+        {
+          "path": "templates/actor/partials/actor-header.hbs",
+          "bytes": 5336,
+          "blob": "5fe9793957db9349397f65503aacf35d6aec36d8"
+        },
+        {
+          "path": "templates/actor/partials/actor-item-list.hbs",
+          "bytes": 622,
+          "blob": "2315b8f9eb97e3d7efa6fd990e8942d3386773b5"
+        },
+        {
+          "path": "templates/actor/partials/actor-items.hbs",
+          "bytes": 1793,
+          "blob": "e8fe773cabe81a16a54c166cfac3ea6c97e02f81"
+        },
+        {
+          "path": "templates/actor/partials/actor-paths.hbs",
+          "bytes": 27,
+          "blob": "41ce7a9d86f78e243d88d8a0e8445bab9fed8516"
+        },
+        {
+          "path": "templates/actor/partials/actor-proficiencies.hbs",
+          "bytes": 2379,
+          "blob": "aefb3adfabda547a0436e566ee79bf3bc04d136f"
+        },
+        {
+          "path": "templates/actor/partials/actor-rituals.hbs",
+          "bytes": 1616,
+          "blob": "f2fb0ff5709c2a1f63222940abb0cda21edb541a"
+        },
+        {
+          "path": "templates/actor/partials/actor-traits.hbs",
+          "bytes": 1355,
+          "blob": "fd84a17baee118635e51c4cbae9ccf0adddc8640"
+        },
+        {
+          "path": "templates/actor/partials/actor-weapon-arts.hbs",
+          "bytes": 2021,
+          "blob": "5372c4a093b56e37b20f459d3d69632e58f4c9d2"
+        },
+        {
+          "path": "templates/actor/partials/inventory/inventory-item-modifiers.hbs",
+          "bytes": 764,
+          "blob": "a422f0dd68a7cb03defa01cb2774473c8fea0ef7"
+        },
+        {
+          "path": "templates/actor/partials/inventory/inventory-list-armor.hbs",
+          "bytes": 1321,
+          "blob": "497abfc9a172c56e7a1c71257857a221ebd1aa54"
+        },
+        {
+          "path": "templates/actor/partials/inventory/inventory-list-beltItems.hbs",
+          "bytes": 1086,
+          "blob": "d323595e9fdd819adc4b7f267e58256d3ad9b245"
+        },
+        {
+          "path": "templates/actor/partials/inventory/inventory-list-consumables.hbs",
+          "bytes": 4622,
+          "blob": "03398912700af38633c846f877968d6d9d46d578"
+        },
+        {
+          "path": "templates/actor/partials/inventory/inventory-list-misc.hbs",
+          "bytes": 2092,
+          "blob": "44d882b7f4ee6c13cdf3fcb88a297723c41261f9"
+        },
+        {
+          "path": "templates/actor/partials/inventory/inventory-list-shields.hbs",
+          "bytes": 1472,
+          "blob": "375be40dfbbf7e90c0772a03a904ebcbf485bbcf"
+        },
+        {
+          "path": "templates/actor/partials/inventory/inventory-list-tools.hbs",
+          "bytes": 1781,
+          "blob": "a03d53c7923d06f1eb72de647c5000f4f9e7e8c1"
+        },
+        {
+          "path": "templates/actor/partials/inventory/inventory-list-weapons.hbs",
+          "bytes": 1667,
+          "blob": "a070f2ea293c9ae77afed403f0dc8a75d26ae2e9"
+        },
+        {
+          "path": "templates/actor/partials/stats/editable-stat-card-max.hbs",
+          "bytes": 443,
+          "blob": "1760bb140dc9d6344ad345d987309f5cd07a57fd"
+        },
+        {
+          "path": "templates/actor/partials/stats/editable-stat-card.hbs",
+          "bytes": 320,
+          "blob": "a9375ca96ac3bb6df857db6cbfaf3c5166799c5a"
+        },
+        {
+          "path": "templates/actor/partials/stats/rollable-stat-card.hbs",
+          "bytes": 208,
+          "blob": "b53857cacfc24cc066d6185aceb8af17f9405802"
+        },
+        {
+          "path": "templates/actor/partials/stats/stat-card.hbs",
+          "bytes": 221,
+          "blob": "28da01585134043602c943cb17e229380f01e0ee"
+        },
+        {
+          "path": "templates/actor/tabs/actor-attributesAndProficiencies.hbs",
+          "bytes": 1748,
+          "blob": "995560923b7131732725d8b64728c2efb317ccc0"
+        },
+        {
+          "path": "templates/actor/tabs/actor-biography.hbs",
+          "bytes": 307,
+          "blob": "015ef3f7f4ef5df1974fd8c5f890828d28c15dc6"
+        },
+        {
+          "path": "templates/actor/tabs/actor-combat.hbs",
+          "bytes": 1776,
+          "blob": "3b3c7c0e87ce0661fdb37edf8ec87c2f3e083281"
+        },
+        {
+          "path": "templates/actor/tabs/actor-details.hbs",
+          "bytes": 2388,
+          "blob": "9542c82e804308335e790f459bca01b5cde66375"
+        },
+        {
+          "path": "templates/actor/tabs/actor-inventory.hbs",
+          "bytes": 1213,
+          "blob": "8baf6f77ca63238feafd1161dea0c31e4996629a"
+        },
+        {
+          "path": "templates/actor/tabs/actor-notes.hbs",
+          "bytes": 26,
+          "blob": "8ef4e8429c0f4b57ee41921919b4a498d5ef50d2"
+        },
+        {
+          "path": "templates/actor/tabs/actor-paths.hbs",
+          "bytes": 1082,
+          "blob": "b80d62450e92472da1979f3e2aa051f16c268dc9"
+        },
+        {
+          "path": "templates/actor/tabs/actor-techniques.hbs",
+          "bytes": 882,
+          "blob": "967ae302e4c577d1a1dff270554de1997262e26f"
+        },
+        {
+          "path": "templates/actor/tabs/actor-traitsAndPaths.hbs",
+          "bytes": 3743,
+          "blob": "d057c210a6642bec70e5e3704ecc7249967cb3e4"
+        },
+        {
+          "path": "templates/item/item-armor-sheet.hbs",
+          "bytes": 5448,
+          "blob": "2440a5024260f211d77190f99311fa0b0af4e8b1"
+        },
+        {
+          "path": "templates/item/item-beltItem-sheet.hbs",
+          "bytes": 2039,
+          "blob": "0dd1acf79e54b4e62bac28c93141e5319d831722"
+        },
+        {
+          "path": "templates/item/item-charm-sheet.hbs",
+          "bytes": 4551,
+          "blob": "a9466bbea40510797d75318ee65e719b8a34a0cc"
+        },
+        {
+          "path": "templates/item/item-consumable-sheet.hbs",
+          "bytes": 10027,
+          "blob": "cb36e0b4cc70d705e1f4701b0b22630a348fd071"
+        },
+        {
+          "path": "templates/item/item-item-sheet.hbs",
+          "bytes": 3839,
+          "blob": "8660ab4f942d45d9af195db51d7b0096486ea55e"
+        },
+        {
+          "path": "templates/item/item-loot-sheet.hbs",
+          "bytes": 2178,
+          "blob": "54635edd91fb27e3c549cf0ea2ec64f6867960dd"
+        },
+        {
+          "path": "templates/item/item-modifier-sheet.hbs",
+          "bytes": 1854,
+          "blob": "eb668715f6c9876840dcc725ec176a5392d5a2d7"
+        },
+        {
+          "path": "templates/item/item-path-sheet.hbs",
+          "bytes": 8115,
+          "blob": "0d7b35bff1902e7941a00aa59a9d768151509744"
+        },
+        {
+          "path": "templates/item/item-proficiency-sheet.hbs",
+          "bytes": 2777,
+          "blob": "ca749a1b81460d81cb81a1c63ed9492972918507"
+        },
+        {
+          "path": "templates/item/item-sheet.hbs",
+          "bytes": 1615,
+          "blob": "e392bf5afa5e29ecbe053b0a1efbdb3e54e0356f"
+        },
+        {
+          "path": "templates/item/item-shield-sheet.hbs",
+          "bytes": 4337,
+          "blob": "65f3ad3123b6284e2cb0cae85fd7cd961e2083d0"
+        },
+        {
+          "path": "templates/item/item-technique-sheet.hbs",
+          "bytes": 12331,
+          "blob": "d46f94c77cce2030df25551ede9e73732a3b2934"
+        },
+        {
+          "path": "templates/item/item-tool-sheet.hbs",
+          "bytes": 3139,
+          "blob": "2e51eda21289fe43b56904a118f3eedf1b20f0a9"
+        },
+        {
+          "path": "templates/item/item-trait-sheet.hbs",
+          "bytes": 6233,
+          "blob": "f4537101e2e57d91bbb344d0b13f880e60ea7532"
+        },
+        {
+          "path": "templates/item/item-weapon-sheet.hbs",
+          "bytes": 10150,
+          "blob": "6d406eb790ff4b0ef0d8ec3c77711cffc4eef9ce"
+        },
+        {
+          "path": "templates/item/parts/item-effects.hbs",
+          "bytes": 2195,
+          "blob": "b16386c3e3ebb63c41bceb066a181b379f32db19"
+        }
+      ]
+    },
+    {
+      "id": "bobafett89",
+      "repository": "Bobafett89/UnofficialHKrpg",
+      "commit": "b2d8c178f54e0ad4f77dc255408c0454144ec117",
+      "scope": "FULL_PINNED_TREE",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "bytes": 1067,
+          "blob": "4afcb0652a7c4b8ef24a82b35187ae2f587e176a"
+        },
+        {
+          "path": "assets/trapez.png",
+          "bytes": 1174,
+          "blob": "0a6f573b33661ff17bdba870338186adc967113a"
+        },
+        {
+          "path": "css/Lora.ttf",
+          "bytes": 210884,
+          "blob": "b23ea9487a3725ee3560b5c26c9d3a4cb461ae31"
+        },
+        {
+          "path": "css/hkrpgStyle.css",
+          "bytes": 6041,
+          "blob": "ff640d59d97bd6cca01f445c46cc9a1ccc7920e4"
+        },
+        {
+          "path": "documents/hkrpgActorSheet.mjs",
+          "bytes": 7374,
+          "blob": "c77a3ef3c2bfed0329064c56e29d593977dcdeee"
+        },
+        {
+          "path": "documents/hkrpgActors.mjs",
+          "bytes": 12222,
+          "blob": "2ef7d1d84d0814d18d6eff1afb3169edf26e95c0"
+        },
+        {
+          "path": "documents/hkrpgEffectSheet.mjs",
+          "bytes": 1074,
+          "blob": "62a5d5d34c9adc6331b5e507ec6ac85a2aefc25a"
+        },
+        {
+          "path": "documents/hkrpgEffects.mjs",
+          "bytes": 2422,
+          "blob": "50e6b7d237f04b7e22b27ac89ddb7e59fe6ca181"
+        },
+        {
+          "path": "documents/hkrpgItemSheet.mjs",
+          "bytes": 4584,
+          "blob": "040e980df832d5afe80d55b18ed75c51cd0d4cea"
+        },
+        {
+          "path": "documents/hkrpgItems.mjs",
+          "bytes": 12372,
+          "blob": "6b8d22dd9a8163a2d17da3b3a8b62423af6f4df7"
+        },
+        {
+          "path": "hkrpg.mjs",
+          "bytes": 4505,
+          "blob": "a309940f41730e558a5a4cc2c41254bd29f5fe2e"
+        },
+        {
+          "path": "languages/en.json",
+          "bytes": 4347,
+          "blob": "956ec24d027d4f85d515a92172a052c6afff1331"
+        },
+        {
+          "path": "languages/ru.json",
+          "bytes": 5824,
+          "blob": "70096d695f55cfc0b7887989b95f3238c39dcd47"
+        },
+        {
+          "path": "modules/Templates.mjs",
+          "bytes": 345,
+          "blob": "efa6ef557c4f99c5d537c0392396220b2ef1c7aa"
+        },
+        {
+          "path": "readme.txt",
+          "bytes": 132,
+          "blob": "3e12c448f92b188dfbb881cef6013eb6c1362366"
+        },
+        {
+          "path": "system.json",
+          "bytes": 1430,
+          "blob": "e53c08c5592bb0b78e09b0d607dd6f713e954bb6"
+        },
+        {
+          "path": "templates/Actors/Parts/EquipmentTab.hbs",
+          "bytes": 14113,
+          "blob": "acab1d106f0078cc66da482e95eaa42a2b720120"
+        },
+        {
+          "path": "templates/Actors/Parts/HeaderPart.hbs",
+          "bytes": 15011,
+          "blob": "5260395ef2283cb9402ed44377888e52766fa11e"
+        },
+        {
+          "path": "templates/Actors/Parts/SkillsTab.hbs",
+          "bytes": 6170,
+          "blob": "8d82667f0ffa295e367ae9e236af646ee4208daf"
+        },
+        {
+          "path": "templates/Actors/Parts/SpecialTab.hbs",
+          "bytes": 2038,
+          "blob": "98c10a24cb996f122fad35d63e0b38c691209f99"
+        },
+        {
+          "path": "templates/Actors/PlayerSheet.hbs",
+          "bytes": 2159,
+          "blob": "63333b3dc8e3bc2c2357e6711ee56134dbe8caa2"
+        },
+        {
+          "path": "templates/Effects/ActorEffectSheet.hbs",
+          "bytes": 6205,
+          "blob": "69f456d490895e11ff805b2a42605e3be56ec54b"
+        },
+        {
+          "path": "templates/Effects/AttrBonusSheet.hbs",
+          "bytes": 902,
+          "blob": "ea607186b66069e50a3b8a0f7433bbe2f96e420f"
+        },
+        {
+          "path": "templates/EquipmentSheets/ArcaneFociSheet.hbs",
+          "bytes": 2499,
+          "blob": "2174a82093669dee63a60d0039785c5a441477ee"
+        },
+        {
+          "path": "templates/EquipmentSheets/ArmorSheet.hbs",
+          "bytes": 2343,
+          "blob": "ede1c8dddafb54be60fa046286c1fd7038986848"
+        },
+        {
+          "path": "templates/EquipmentSheets/CharmSheet.hbs",
+          "bytes": 1425,
+          "blob": "e7d320347e7356c0e9ea4a61594cc637da69a5d5"
+        },
+        {
+          "path": "templates/EquipmentSheets/FlaskSheet.hbs",
+          "bytes": 2041,
+          "blob": "2a6a82d00c40b296982b66d9dbe9924322df27cb"
+        },
+        {
+          "path": "templates/EquipmentSheets/FoodSheet.hbs",
+          "bytes": 2583,
+          "blob": "cc59bf2ecab21662c7b2d9e35e26e402bab1770d"
+        },
+        {
+          "path": "templates/EquipmentSheets/OtherSheet.hbs",
+          "bytes": 1651,
+          "blob": "b2ba5f23a624aeb96edbb2a8f30f22e8e483505a"
+        },
+        {
+          "path": "templates/EquipmentSheets/PoisonSheet.hbs",
+          "bytes": 2004,
+          "blob": "7a1e0e22a0f73d90b9969608c9aec9e48faa9063"
+        },
+        {
+          "path": "templates/EquipmentSheets/PotionSheet.hbs",
+          "bytes": 2007,
+          "blob": "af8dacdc7869d6b44f39e5952cb6c12538abf323"
+        },
+        {
+          "path": "templates/EquipmentSheets/ShieldSheet.hbs",
+          "bytes": 2764,
+          "blob": "2aa41ee8f2bcf06e69073d4e08a532894981c4dc"
+        },
+        {
+          "path": "templates/EquipmentSheets/ToolSheet.hbs",
+          "bytes": 2033,
+          "blob": "93b2eecf3291d0095d7225773382b7b537fca1b6"
+        },
+        {
+          "path": "templates/EquipmentSheets/TrapSheet.hbs",
+          "bytes": 2029,
+          "blob": "7bd83876b9779de456d1b34bc71419a66008d0cb"
+        },
+        {
+          "path": "templates/EquipmentSheets/WeaponSheet.hbs",
+          "bytes": 2754,
+          "blob": "bf3261f27e8b5c2e801ef68ca2a312d08a6d10a7"
+        },
+        {
+          "path": "templates/SkillsSheets/ArcanaSheet.hbs",
+          "bytes": 1052,
+          "blob": "53d209af5bf2084f61734b7b0a1879accbd66661"
+        },
+        {
+          "path": "templates/SkillsSheets/ArtSheet.hbs",
+          "bytes": 1055,
+          "blob": "8183135f40e7ab9dfa2015de627037ed31b3baff"
+        },
+        {
+          "path": "templates/SkillsSheets/PathSheet.hbs",
+          "bytes": 2292,
+          "blob": "efe3327819b85e4b8426b7dbce0161f89e547f8e"
+        },
+        {
+          "path": "templates/SkillsSheets/ProfSheet.hbs",
+          "bytes": 3080,
+          "blob": "113faeb9c990b1d33106e7eb92bcb0a3c9ad05b2"
+        },
+        {
+          "path": "templates/SkillsSheets/TraitSheet.hbs",
+          "bytes": 1787,
+          "blob": "24638d9d7cc74d128970edf2a50172e3a0b4d2c6"
+        }
+      ]
+    },
+    {
+      "id": "lazyselkie",
+      "repository": "LazySelkie/hollow-knight-rpg",
+      "commit": "7e67b68044e52ea7df236216ac8fc36669edcbed",
+      "scope": "FULL_PINNED_TREE",
+      "files": [
+        {
+          "path": ".gitignore",
+          "bytes": 78,
+          "blob": "0ffd72cc373a2d829adb7b65cf694eb5bb6ad500"
+        },
+        {
+          "path": "LICENSE.txt",
+          "bytes": 1072,
+          "blob": "740121c968f6d9a46eb6a69fad9cd6bb244ecf04"
+        },
+        {
+          "path": "README.md",
+          "bytes": 335,
+          "blob": "b7569d12113126fcb58f7365a41ae16b83eaed7b"
+        },
+        {
+          "path": "fonts/Constantine.ttf",
+          "bytes": 323352,
+          "blob": "7edb2708f2f2b38d2f5b0ae168952dba6c347254"
+        },
+        {
+          "path": "fonts/Constantine.zip",
+          "bytes": 121456,
+          "blob": "fb0fd93e404a7c358537a787e24c49d00055f883"
+        },
+        {
+          "path": "fonts/install-a-new-font.txt",
+          "bytes": 2777,
+          "blob": "c28499888d9e5a102017f85dd58f1c6909c57f57"
+        },
+        {
+          "path": "gulpfile.js",
+          "bytes": 745,
+          "blob": "1ebead457e0b7d65623e59c8e631cb627c817cdf"
+        },
+        {
+          "path": "icons/Xbox_One_Achievement_Art_Focus.png",
+          "bytes": 616028,
+          "blob": "e412f052ccb53d1a37aa7d39c31faa77d50d2d6f"
+        },
+        {
+          "path": "icons/Xbox_One_Achievement_Art_Focus.webp",
+          "bytes": 93150,
+          "blob": "5a953e031d24846d339cc9f540e6463cb4aa5f53"
+        },
+        {
+          "path": "lang/en.json",
+          "bytes": 2470,
+          "blob": "f19b289ebfa3c8eb63d1c4e0915d22f2679cc19b"
+        },
+        {
+          "path": "lang/ru.json",
+          "bytes": 1927,
+          "blob": "ecc73669c6ac330a1536e047b48db7cd77b861c2"
+        },
+        {
+          "path": "module/actor-sheet.js",
+          "bytes": 8885,
+          "blob": "91e7497c31e662369ff0af7ba1b6a13045de7e29"
+        },
+        {
+          "path": "module/actor.js",
+          "bytes": 9895,
+          "blob": "4f5514de5d2e63cc1dca17bbe0d3f537bf3599dc"
+        },
+        {
+          "path": "module/constants.js",
+          "bytes": 86,
+          "blob": "f2f79f658bbffe99119a8f4e1a9491c37755b01c"
+        },
+        {
+          "path": "module/helper.js",
+          "bytes": 11272,
+          "blob": "839a1013fda91774676a420b1077514adb0053e3"
+        },
+        {
+          "path": "module/hk.js",
+          "bytes": 4764,
+          "blob": "0572e05c0256aed8458275dd4a302570c5b6c791"
+        },
+        {
+          "path": "module/item-sheet.js",
+          "bytes": 2176,
+          "blob": "e60f68fd65f8fa4938af79384b5642ba4a2ebfa7"
+        },
+        {
+          "path": "module/item.js",
+          "bytes": 463,
+          "blob": "40d1c3d49b0e55b43163326dc0781fe1c515be8e"
+        },
+        {
+          "path": "module/macro.js",
+          "bytes": 843,
+          "blob": "11076db3cc405412024c4128899369edb03325e7"
+        },
+        {
+          "path": "module/templates.js",
+          "bytes": 887,
+          "blob": "17c615094f0c41330e416fd2483d2e15724c2fd1"
+        },
+        {
+          "path": "module/token.js",
+          "bytes": 1536,
+          "blob": "528316a11b02f6ec0b94f7c0de5a66cad1609213"
+        },
+        {
+          "path": "package.json",
+          "bytes": 405,
+          "blob": "d3f8ed221035979cf7ff4e3047313a4f83811a9c"
+        },
+        {
+          "path": "styles/hk.css",
+          "bytes": 7729,
+          "blob": "7b4fe3a5c016e154a58afb44a9dd96ebb32de07d"
+        },
+        {
+          "path": "styles/hk.less",
+          "bytes": 4710,
+          "blob": "c6642708f25d84ccd758a4626ef08ee458bbfac8"
+        },
+        {
+          "path": "system.json",
+          "bytes": 926,
+          "blob": "7d90eed6938450cf3eca5e94619f819cae22c42d"
+        },
+        {
+          "path": "template.json",
+          "bytes": 3790,
+          "blob": "cccb6a811a6c883199e90c0db5a56f2d109ea24f"
+        },
+        {
+          "path": "templates/actor-sheet.html",
+          "bytes": 23034,
+          "blob": "593d14a7e5aa4c7886abe258012fbc9b45942430"
+        },
+        {
+          "path": "templates/item-sheet.html",
+          "bytes": 2770,
+          "blob": "0b7adb796c131624552e1b995e745bf266caf57c"
+        },
+        {
+          "path": "templates/parts/item-sheet-armor.html",
+          "bytes": 1788,
+          "blob": "829a94326715d40ddee60445cc439f49befc3975"
+        },
+        {
+          "path": "templates/parts/item-sheet-charm.html",
+          "bytes": 1788,
+          "blob": "829a94326715d40ddee60445cc439f49befc3975"
+        },
+        {
+          "path": "templates/parts/item-sheet-equipment.html",
+          "bytes": 932,
+          "blob": "3e7910ae6198826999aa0e0081247ca156ec9f84"
+        },
+        {
+          "path": "templates/parts/item-sheet-path.html",
+          "bytes": 1978,
+          "blob": "8c879326bb07d25ba6ba36efe9191c7eed9453fb"
+        },
+        {
+          "path": "templates/parts/item-sheet-technique.html",
+          "bytes": 1788,
+          "blob": "829a94326715d40ddee60445cc439f49befc3975"
+        },
+        {
+          "path": "templates/parts/item-sheet-trait.html",
+          "bytes": 1451,
+          "blob": "b9e44ea501f1526f63b8f8951ffcc5684125024f"
+        },
+        {
+          "path": "templates/parts/item-sheet-weapon-shield.html",
+          "bytes": 1788,
+          "blob": "829a94326715d40ddee60445cc439f49befc3975"
+        }
+      ]
+    },
+    {
+      "id": "bcdice",
+      "repository": "bcdice/BCDice",
+      "commit": "8034de791014ca134a7b46e96e4604b59078e2c0",
+      "scope": "HKRPG_ONLY",
+      "files": [
+        {
+          "path": "LICENSE",
+          "bytes": 1539,
+          "blob": "9e3bc5ce9de653ccd4f9060aa1644e9cb343ba92"
+        },
+        {
+          "path": "lib/bcdice/game_system/TheUnofficialHollowKnightRPG.rb",
+          "bytes": 5682,
+          "blob": "07e4a9b78b87d5cbd093a99853711f62b734bdea"
+        },
+        {
+          "path": "test/data/TheUnofficialHollowKnightRPG.toml",
+          "bytes": 4904,
+          "blob": "c87f6f1824610916334fa1981a9ced8fdfa0b33c"
+        }
+      ]
+    },
+    {
+      "id": "rose",
+      "repository": "Rose1Starlight/Hollow-Knight-RPG",
+      "commit": "9b96d600ccb1010a94ea1b5c5019ad5d305c9792",
+      "scope": "FULL_PINNED_TREE",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 66,
+          "blob": "dfe0770424b2a19faf507a501ebfc23be8f54e7b"
+        },
+        {
+          "path": "README.md",
+          "bytes": 2758,
+          "blob": "27386b3ef1d7269ead56c0c95f00a18e6c25cbb4"
+        },
+        {
+          "path": "backgrounds/background.webp",
+          "bytes": 460194,
+          "blob": "95b9a0a3e49dc22dc67a32e8734a0298a5010379"
+        },
+        {
+          "path": "css/hollow-knight.css",
+          "bytes": 15307,
+          "blob": "14a241a5197c75fb678ec2c33ffb9456dd4f645c"
+        },
+        {
+          "path": "lang/en.json",
+          "bytes": 3202,
+          "blob": "4d51f1d5e26b345383a19eaca6f3e1ef0d85ee41"
+        },
+        {
+          "path": "lang/pt-BR.json",
+          "bytes": 3884,
+          "blob": "48bb0fc9984664307e2a41a3c58fd20950e1074b"
+        },
+        {
+          "path": "module/data/item-traits.mjs",
+          "bytes": 997,
+          "blob": "3281203561d89a3cc86d47dd933b2f96fc4bd8f9"
+        },
+        {
+          "path": "module/documents/actor.mjs",
+          "bytes": 20088,
+          "blob": "864c8e1821baac763662e0fcea816c2d456d3fe4"
+        },
+        {
+          "path": "module/documents/item.mjs",
+          "bytes": 16195,
+          "blob": "ed323879eabd34f8195b1927900dc6a857863954"
+        },
+        {
+          "path": "module/helpers/handlebars.mjs",
+          "bytes": 1408,
+          "blob": "decf1aa2cb1d621dc316a068999527191bccaa5e"
+        },
+        {
+          "path": "module/hollow-knight.mjs",
+          "bytes": 15131,
+          "blob": "e4c67e2372a4cd168d19d9ee8c05a7115dad02c3"
+        },
+        {
+          "path": "module/rolls/rolls.mjs",
+          "bytes": 5394,
+          "blob": "8402b3d6d7c23fbd7aef993a016424412b50c452"
+        },
+        {
+          "path": "module/settings.mjs",
+          "bytes": 939,
+          "blob": "559276b5b843b8bc8ce2afb0a96a54a59c3cfbc3"
+        },
+        {
+          "path": "module/sheets/arcana-sheet.mjs",
+          "bytes": 497,
+          "blob": "9a32d013f58432f2ffda24f012698599beceb41e"
+        },
+        {
+          "path": "module/sheets/armor-sheet.mjs",
+          "bytes": 495,
+          "blob": "92c5e80494cf81b0babda1ff1ae8ce7f289056cb"
+        },
+        {
+          "path": "module/sheets/art-sheet.mjs",
+          "bytes": 481,
+          "blob": "f3ed03304b9dfc8f0b8c4e05a523e61a16840b85"
+        },
+        {
+          "path": "module/sheets/bug-sheet.mjs",
+          "bytes": 18337,
+          "blob": "e0942b52cf87784a49f96b50dce809e83d8e4ccb"
+        },
+        {
+          "path": "module/sheets/charm-sheet.mjs",
+          "bytes": 484,
+          "blob": "6c1c35af60ee3af168db510194f3e4448d6ff88e"
+        },
+        {
+          "path": "module/sheets/consumable-sheet.mjs",
+          "bytes": 1053,
+          "blob": "e334b3f3835ca7887857357f0db8d607ac13ede5"
+        },
+        {
+          "path": "module/sheets/creature-sheet.mjs",
+          "bytes": 18342,
+          "blob": "10c217c46ae6a3b1474ee916590938827667b4ff"
+        },
+        {
+          "path": "module/sheets/equipment-sheet.mjs",
+          "bytes": 521,
+          "blob": "1f58e25c8a67372735f4ada9ef4a39e645076c6e"
+        },
+        {
+          "path": "module/sheets/npc-sheet.mjs",
+          "bytes": 18317,
+          "blob": "3517b31f5de9f256d9ba81660a2cac95de13bdee"
+        },
+        {
+          "path": "module/sheets/path-sheet.mjs",
+          "bytes": 1331,
+          "blob": "e97f133f27a44ffc286807914a57794b986222b7"
+        },
+        {
+          "path": "module/sheets/trait-sheet.mjs",
+          "bytes": 484,
+          "blob": "ab9e3396e898d43ade81a27339cebc7039d0b04d"
+        },
+        {
+          "path": "module/sheets/weapon-sheet.mjs",
+          "bytes": 489,
+          "blob": "c90861af22f39a773b0f32483e376ea061ab2de2"
+        },
+        {
+          "path": "packs/arcana/000021.ldb",
+          "bytes": 91228,
+          "blob": "75628ef987816c5ced23dbdfb806ff321bb8929d"
+        },
+        {
+          "path": "packs/arcana/000046.log",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/arcana/CURRENT",
+          "bytes": 16,
+          "blob": "e146ef6f146f29e2c3dbaa447874d72bde25290f"
+        },
+        {
+          "path": "packs/arcana/LOCK",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/arcana/LOG",
+          "bytes": 648,
+          "blob": "667c7e1d3ccb43d8a8dd01e39138c2aaffc4a1b7"
+        },
+        {
+          "path": "packs/arcana/LOG.old",
+          "bytes": 648,
+          "blob": "63b478ddd17ec2c37b215996f7673fea95d1f9b3"
+        },
+        {
+          "path": "packs/arcana/MANIFEST-000044",
+          "bytes": 139,
+          "blob": "95d4cad7e848f7f987fb07e528c86e7a60a8d126"
+        },
+        {
+          "path": "packs/armor/000008.log",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/armor/CURRENT",
+          "bytes": 16,
+          "blob": "f7753e22ae749f1da10aec734dc77cb45c410794"
+        },
+        {
+          "path": "packs/armor/LOCK",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/armor/LOG",
+          "bytes": 440,
+          "blob": "e898280d3a5856014f71fb68dc3d792f43e64ac0"
+        },
+        {
+          "path": "packs/armor/LOG.old",
+          "bytes": 139,
+          "blob": "b4913a099be712c9679aed83d3140e703095675f"
+        },
+        {
+          "path": "packs/armor/MANIFEST-000006",
+          "bytes": 65,
+          "blob": "97450be86f5fb90e46dddbf55e8d2014763a95fd"
+        },
+        {
+          "path": "packs/arts/000043.ldb",
+          "bytes": 29865,
+          "blob": "114ac6c819d583bcc8e2eb5c28ecc7bf68b40f9a"
+        },
+        {
+          "path": "packs/arts/000046.log",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/arts/CURRENT",
+          "bytes": 16,
+          "blob": "e146ef6f146f29e2c3dbaa447874d72bde25290f"
+        },
+        {
+          "path": "packs/arts/LOCK",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/arts/LOG",
+          "bytes": 648,
+          "blob": "b1c2e7296823c359c2f9f1ea3d2bb2ce13baf803"
+        },
+        {
+          "path": "packs/arts/LOG.old",
+          "bytes": 480,
+          "blob": "8c3015d0d1533fac8fc4fbcd3050973b04674f98"
+        },
+        {
+          "path": "packs/arts/MANIFEST-000044",
+          "bytes": 137,
+          "blob": "fb905de1c4770adb6f8b7530e053e222682085b3"
+        },
+        {
+          "path": "packs/charms/000021.ldb",
+          "bytes": 52484,
+          "blob": "66df88d685f85b7fafb206850d51db8cf2b5d805"
+        },
+        {
+          "path": "packs/charms/000046.log",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/charms/CURRENT",
+          "bytes": 16,
+          "blob": "e146ef6f146f29e2c3dbaa447874d72bde25290f"
+        },
+        {
+          "path": "packs/charms/LOCK",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/charms/LOG",
+          "bytes": 648,
+          "blob": "25bc71d335c5918d0f445761309884d84794c0c5"
+        },
+        {
+          "path": "packs/charms/LOG.old",
+          "bytes": 648,
+          "blob": "f84dce2666ceb3dc92f9dc0287a29b2a4356f7dc"
+        },
+        {
+          "path": "packs/charms/MANIFEST-000044",
+          "bytes": 137,
+          "blob": "e6bc545162c0995f4d2544eb8d81a44719616928"
+        },
+        {
+          "path": "packs/consumables/000008.log",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/consumables/CURRENT",
+          "bytes": 16,
+          "blob": "f7753e22ae749f1da10aec734dc77cb45c410794"
+        },
+        {
+          "path": "packs/consumables/LOCK",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/consumables/LOG",
+          "bytes": 440,
+          "blob": "87325ed84e72e24055ee40bd629b5fddd6883bda"
+        },
+        {
+          "path": "packs/consumables/LOG.old",
+          "bytes": 139,
+          "blob": "faa669da9c7a021cc2150837ec8630f6a7032d40"
+        },
+        {
+          "path": "packs/consumables/MANIFEST-000006",
+          "bytes": 65,
+          "blob": "97450be86f5fb90e46dddbf55e8d2014763a95fd"
+        },
+        {
+          "path": "packs/equipment/000046.log",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/equipment/CURRENT",
+          "bytes": 16,
+          "blob": "e146ef6f146f29e2c3dbaa447874d72bde25290f"
+        },
+        {
+          "path": "packs/equipment/LOCK",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/equipment/LOG",
+          "bytes": 446,
+          "blob": "205818bc50c3ac75e5c3a675a5e80b42edc11d77"
+        },
+        {
+          "path": "packs/equipment/LOG.old",
+          "bytes": 446,
+          "blob": "1dd3bd0c9845b7fe883f1a4273f7c90d762d0194"
+        },
+        {
+          "path": "packs/equipment/MANIFEST-000044",
+          "bytes": 65,
+          "blob": "26be758e1a0c5c7fad38847fff7601446db63518"
+        },
+        {
+          "path": "packs/paths/000043.ldb",
+          "bytes": 20775,
+          "blob": "7d0e038458658116bfca7e852397acb31f67e388"
+        },
+        {
+          "path": "packs/paths/000046.log",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/paths/CURRENT",
+          "bytes": 16,
+          "blob": "e146ef6f146f29e2c3dbaa447874d72bde25290f"
+        },
+        {
+          "path": "packs/paths/LOCK",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/paths/LOG",
+          "bytes": 648,
+          "blob": "46df320314ac908a905240ec4f8913cf7ac49b7a"
+        },
+        {
+          "path": "packs/paths/LOG.old",
+          "bytes": 480,
+          "blob": "08e1e3eb6c76cf98b0402ae26d1c83c14ceefabb"
+        },
+        {
+          "path": "packs/paths/MANIFEST-000044",
+          "bytes": 137,
+          "blob": "d2e96b8033284289b01413e7c6b2d5f5b6e4b8b3"
+        },
+        {
+          "path": "packs/traits/000043.ldb",
+          "bytes": 61507,
+          "blob": "10eb18b06db0a586fd5af7a273802b395d652faf"
+        },
+        {
+          "path": "packs/traits/000046.log",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/traits/CURRENT",
+          "bytes": 16,
+          "blob": "e146ef6f146f29e2c3dbaa447874d72bde25290f"
+        },
+        {
+          "path": "packs/traits/LOCK",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/traits/LOG",
+          "bytes": 648,
+          "blob": "d378c445a3b802b98e8966dd3e79f1a433c4ebc3"
+        },
+        {
+          "path": "packs/traits/LOG.old",
+          "bytes": 480,
+          "blob": "185cb2a39657325fab79139e3b633b1d44ad5cea"
+        },
+        {
+          "path": "packs/traits/MANIFEST-000044",
+          "bytes": 139,
+          "blob": "f6a1aa9602d8f21858ea1a974fc7c5c6c65f342c"
+        },
+        {
+          "path": "packs/weapons/000008.log",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/weapons/CURRENT",
+          "bytes": 16,
+          "blob": "f7753e22ae749f1da10aec734dc77cb45c410794"
+        },
+        {
+          "path": "packs/weapons/LOCK",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "packs/weapons/LOG",
+          "bytes": 440,
+          "blob": "2a54cc3a39024f6da11ebe1faebd1cd5b0086ad0"
+        },
+        {
+          "path": "packs/weapons/LOG.old",
+          "bytes": 139,
+          "blob": "570458d8f85acfa3f529cbf5801044c355344a96"
+        },
+        {
+          "path": "packs/weapons/MANIFEST-000006",
+          "bytes": 65,
+          "blob": "97450be86f5fb90e46dddbf55e8d2014763a95fd"
+        },
+        {
+          "path": "system.json",
+          "bytes": 2698,
+          "blob": "6473ec3eb64b2709d994822e6dc4a3b455f723ab"
+        },
+        {
+          "path": "template.json",
+          "bytes": 5449,
+          "blob": "44d852964e9d2f2e72ab5433ad0c08e978c8f01f"
+        },
+        {
+          "path": "templates/actors/bug-sheet.hbs",
+          "bytes": 47076,
+          "blob": "2c0335b6ab4be837402141c1b8682cb1d478ae91"
+        },
+        {
+          "path": "templates/actors/creature-sheet.hbs",
+          "bytes": 32747,
+          "blob": "5540e578abca718cf3d73d1d2c95821d142a11fb"
+        },
+        {
+          "path": "templates/actors/npc-sheet.hbs",
+          "bytes": 50274,
+          "blob": "3ab3da187f214a437125343590b8ec1b88f293c9"
+        },
+        {
+          "path": "templates/chat/damage-card.hbs",
+          "bytes": 762,
+          "blob": "cc607f833e6bd28bad2a462dcf7d9ed7219f3630"
+        },
+        {
+          "path": "templates/chat/roll-card.hbs",
+          "bytes": 782,
+          "blob": "49316d043c42077d79fa72fc15a6437ff94d052d"
+        },
+        {
+          "path": "templates/chat/spell-card.hbs",
+          "bytes": 836,
+          "blob": "2d4346adc0443ad6096646caf059153b2ddcb204"
+        },
+        {
+          "path": "templates/items/arcana-sheet.hbs",
+          "bytes": 3051,
+          "blob": "4de86bdc88f3b5b8c8899445bd8257a199d41bf9"
+        },
+        {
+          "path": "templates/items/armor-sheet.hbs",
+          "bytes": 3045,
+          "blob": "519b4a0c12ab5c12fed651530fbdb415e3fcc369"
+        },
+        {
+          "path": "templates/items/art-sheet.hbs",
+          "bytes": 2596,
+          "blob": "a778baff1fd661ccd408dc7d333bbfabaa8dad65"
+        },
+        {
+          "path": "templates/items/charm-sheet.hbs",
+          "bytes": 2757,
+          "blob": "bd8f38f63f4856bc3c0fa95ff4503628d3f7fd98"
+        },
+        {
+          "path": "templates/items/consumable-sheet.hbs",
+          "bytes": 6079,
+          "blob": "7db2e1685586b3e35ce7aab9fd6e109beaf479ac"
+        },
+        {
+          "path": "templates/items/equipment-sheet.hbs",
+          "bytes": 2782,
+          "blob": "5e78de96a25872fe214378cabdcedbd7fdc2c115"
+        },
+        {
+          "path": "templates/items/path-sheet.hbs",
+          "bytes": 8103,
+          "blob": "97e597109e3b724d17c4a22c50025a2b95cbab2d"
+        },
+        {
+          "path": "templates/items/trait-sheet.hbs",
+          "bytes": 2409,
+          "blob": "2499ad8c0df86cc80e49530aca5be8a6501ef832"
+        },
+        {
+          "path": "templates/items/weapon-sheet.hbs",
+          "bytes": 4461,
+          "blob": "61a07754cb92ebc47a56310025f4c3e031304260"
+        }
+      ]
+    },
+    {
+      "id": "daniil",
+      "repository": "DaniilDeyron/hollow-knight-rpg",
+      "commit": "73f160fd7f40dd6e4d3b393ba60303b3e659fe24",
+      "scope": "FULL_PINNED_TREE",
+      "files": [
+        {
+          "path": ".github/workflows/release.yml",
+          "bytes": 8307,
+          "blob": "c31ec0e836f844a82660b6e6e8477403ec39991f"
+        },
+        {
+          "path": ".github/workflows/validate.yml",
+          "bytes": 1524,
+          "blob": "c2e22be0e4199e9ec8eb1c313f372b572ca4bd8e"
+        },
+        {
+          "path": ".gitignore",
+          "bytes": 71,
+          "blob": "bd02e1d4c2e03c3adf7682ccb30bad78035f7e05"
+        },
+        {
+          "path": "assets/icons/status/suffocation.svg",
+          "bytes": 904,
+          "blob": "6899653c54ade0042336f654236a3a74463990e3"
+        },
+        {
+          "path": "dist/v0.1.100/hollow-knight-rpg.zip",
+          "bytes": 106321,
+          "blob": "6f1f8890f49bd71b216fbed2621d5c4e2481c2da"
+        },
+        {
+          "path": "dist/v0.1.65/hollow-knight-rpg.zip",
+          "bytes": 64045,
+          "blob": "862ba15d50a8ed7fbd7592cd56a6fecb9f324e54"
+        },
+        {
+          "path": "dist/v0.1.66/hollow-knight-rpg.zip",
+          "bytes": 56378,
+          "blob": "e2d7cfe881a1c030c1d183b77d9114d6a2196859"
+        },
+        {
+          "path": "dist/v0.1.67/hollow-knight-rpg.zip",
+          "bytes": 56378,
+          "blob": "8cd87e9bcecbe8c3cee014a61a9f68df1e49b5bc"
+        },
+        {
+          "path": "dist/v0.1.68/hollow-knight-rpg.zip",
+          "bytes": 56380,
+          "blob": "1ec267a3b1d260b1d15e536026ce522e09e64f41"
+        },
+        {
+          "path": "dist/v0.1.69/hollow-knight-rpg.zip",
+          "bytes": 58818,
+          "blob": "2a6dd877c7b6d2a6e91a91dcd335292026716d2c"
+        },
+        {
+          "path": "dist/v0.1.70/hollow-knight-rpg.zip",
+          "bytes": 58950,
+          "blob": "e353d65aef1f9aeb74db3a7951b582dad3500929"
+        },
+        {
+          "path": "dist/v0.1.71/hollow-knight-rpg.zip",
+          "bytes": 59328,
+          "blob": "b700042f0cb927282adc7b20155155a66c77276f"
+        },
+        {
+          "path": "dist/v0.1.72/hollow-knight-rpg.zip",
+          "bytes": 77567,
+          "blob": "3ebe1ba94da00df00bbd0a19ca1c852205535384"
+        },
+        {
+          "path": "dist/v0.1.73/hollow-knight-rpg.zip",
+          "bytes": 65762,
+          "blob": "5dfe0427ceffd70fd1d726d0829633efba797884"
+        },
+        {
+          "path": "dist/v0.1.74/hollow-knight-rpg.zip",
+          "bytes": 65972,
+          "blob": "ec15167096f965a4a8eb82b8ef924146d52a544e"
+        },
+        {
+          "path": "dist/v0.1.75/hollow-knight-rpg.zip",
+          "bytes": 66381,
+          "blob": "6bad9c8a2bd34ab4f1fbd16f2e118e79bb30277e"
+        },
+        {
+          "path": "dist/v0.1.76/hollow-knight-rpg.zip",
+          "bytes": 70154,
+          "blob": "1c59ddfd977a33a329030b955ee13c52a22785a7"
+        },
+        {
+          "path": "dist/v0.1.77/hollow-knight-rpg.zip",
+          "bytes": 70153,
+          "blob": "8c6b0d14f0b4c93cb4999fbafaf4f88430bc7a16"
+        },
+        {
+          "path": "dist/v0.1.78/hollow-knight-rpg.zip",
+          "bytes": 73633,
+          "blob": "de934d09fc0b3fea412277dfd785a634a3018df8"
+        },
+        {
+          "path": "dist/v0.1.79/hollow-knight-rpg.zip",
+          "bytes": 78522,
+          "blob": "a19796316ad71e4ae1fb2e5835ecb25d6d839587"
+        },
+        {
+          "path": "dist/v0.1.80/hollow-knight-rpg.zip",
+          "bytes": 92486,
+          "blob": "0145aa082980252f9f814798f05093e067f6ad52"
+        },
+        {
+          "path": "dist/v0.1.81/hollow-knight-rpg.zip",
+          "bytes": 94342,
+          "blob": "42e31006fdf20e0eefbc529b9ce496321e4441c7"
+        },
+        {
+          "path": "dist/v0.1.82/hollow-knight-rpg.zip",
+          "bytes": 96516,
+          "blob": "53e438c1cb1998f49dabfd9e0557c68038ea38c5"
+        },
+        {
+          "path": "dist/v0.1.83/hollow-knight-rpg.zip",
+          "bytes": 95268,
+          "blob": "b634ec7d95ddefa51cbb38c009a5ede5e78561b9"
+        },
+        {
+          "path": "dist/v0.1.84/hollow-knight-rpg.zip",
+          "bytes": 104220,
+          "blob": "f280763b0e8b66bb84cd078d5dd8b06cbb28bcbe"
+        },
+        {
+          "path": "dist/v0.1.85/hollow-knight-rpg.zip",
+          "bytes": 104862,
+          "blob": "6416788f1ce2270b7f495566e7936194a53d8603"
+        },
+        {
+          "path": "dist/v0.1.86/hollow-knight-rpg.zip",
+          "bytes": 105505,
+          "blob": "1d5b9fc37af176070a257e0a010f8ddd02574dac"
+        },
+        {
+          "path": "dist/v0.1.88/hollow-knight-rpg.zip",
+          "bytes": 105839,
+          "blob": "34ba3c3f97f366f57821616ca943add41b8f378c"
+        },
+        {
+          "path": "dist/v0.1.89/hollow-knight-rpg.zip",
+          "bytes": 105840,
+          "blob": "270822aeeca7da72f504e6dd563ddcb4130e2324"
+        },
+        {
+          "path": "dist/v0.1.90/hollow-knight-rpg.zip",
+          "bytes": 105826,
+          "blob": "1ed4dfc67753d783f0d60bf942a7474866d86ad0"
+        },
+        {
+          "path": "dist/v0.1.92/hollow-knight-rpg.zip",
+          "bytes": 105788,
+          "blob": "8c52b43dfbf09d7b8d7adebe89d272850c583b03"
+        },
+        {
+          "path": "dist/v0.1.94/hollow-knight-rpg.zip",
+          "bytes": 105954,
+          "blob": "e64edb69543f8a241ca67d0a072917ba3039ecf7"
+        },
+        {
+          "path": "dist/v0.1.95/hollow-knight-rpg.zip",
+          "bytes": 106096,
+          "blob": "f573dd4a567353fe9b29223e681f37184446e7ac"
+        },
+        {
+          "path": "dist/v0.1.98/hollow-knight-rpg.zip",
+          "bytes": 106144,
+          "blob": "8b52d0fd2714cc5c2f1796bb8708c8a769a4cc22"
+        },
+        {
+          "path": "dist/v0.1.99/hollow-knight-rpg.zip",
+          "bytes": 106183,
+          "blob": "5cb972869d12a3f2082f0caa10c7466d9ae5b741"
+        },
+        {
+          "path": "docs/BOOK_SYSTEM_AUDIT.md",
+          "bytes": 7468,
+          "blob": "e81b48cce765cf01b7308eca1ef05d51ef0d65ff"
+        },
+        {
+          "path": "docs/IMPLEMENTATION_STATUS.md",
+          "bytes": 4331,
+          "blob": "ba8e4ef072ac390912b4db1e7b4f519ba5385590"
+        },
+        {
+          "path": "lang/ru.json",
+          "bytes": 15222,
+          "blob": "94e089c2416b1ed6d9ad3fd66f4f2ae171176196"
+        },
+        {
+          "path": "package.json",
+          "bytes": 119,
+          "blob": "b2774fae2d43dfca42b2402bb01e04a03ce0e189"
+        },
+        {
+          "path": "scripts/data/bug-templates.js",
+          "bytes": 1698,
+          "blob": "5677f627ccd89d788633de9f3a48c735442e225e"
+        },
+        {
+          "path": "scripts/data/character-data.js",
+          "bytes": 8432,
+          "blob": "539dbfeb6eabf84666467cb5349d086164d7c854"
+        },
+        {
+          "path": "scripts/data/charm-data.js",
+          "bytes": 725,
+          "blob": "d2e71e618ed317bf159c314bee42b9f9c24135c7"
+        },
+        {
+          "path": "scripts/data/combat-equipment-library.js",
+          "bytes": 20398,
+          "blob": "b69d87377b871d37539a0cb656e020918038701a"
+        },
+        {
+          "path": "scripts/data/effects-catalog.js",
+          "bytes": 10836,
+          "blob": "4c9402f14790e9c66f3234be6d0c4131517dcf0f"
+        },
+        {
+          "path": "scripts/data/feature-item-data.js",
+          "bytes": 3258,
+          "blob": "c9a8836d4f6d2d99fd6ba3edd8aca0321044e7ec"
+        },
+        {
+          "path": "scripts/data/inventory-item-data.js",
+          "bytes": 1840,
+          "blob": "a174ed91b9bb0dc084e0f8125f287a9cbf190228"
+        },
+        {
+          "path": "scripts/data/status-data.js",
+          "bytes": 634,
+          "blob": "bc598f9afe0887aac9e58b45798d44ac6172d756"
+        },
+        {
+          "path": "scripts/data/technique-data.js",
+          "bytes": 826,
+          "blob": "5360987e2c9964194f7588fd73ac64db07f10433"
+        },
+        {
+          "path": "scripts/data/trait-library.js",
+          "bytes": 31774,
+          "blob": "45ce5e512f2eabf4376f9df3d3b242c7d86241d0"
+        },
+        {
+          "path": "scripts/main.js",
+          "bytes": 16129,
+          "blob": "6d30bd102a4a29bc32e8f4099ecf788659948960"
+        },
+        {
+          "path": "scripts/rolls/chat-reroll.js",
+          "bytes": 9305,
+          "blob": "46137c71a02281d27ab03801982914587c2a3a55"
+        },
+        {
+          "path": "scripts/rolls/pool.js",
+          "bytes": 14806,
+          "blob": "c3ba3cbd94d3b31ac81be66dd2226e2eae1bf4ef"
+        },
+        {
+          "path": "scripts/rules/charm-tracker.js",
+          "bytes": 2128,
+          "blob": "8888177569551379b2613b5a6c82c3a1f067fe7a"
+        },
+        {
+          "path": "scripts/rules/derived.js",
+          "bytes": 1419,
+          "blob": "f905bb072b80f5ad2a5176ccb3a6c28dc09084e5"
+        },
+        {
+          "path": "scripts/rules/effects-sheet.js",
+          "bytes": 5591,
+          "blob": "4f5597759fed796c1dd20bf0328572f9b62efdf1"
+        },
+        {
+          "path": "scripts/rules/equipment-sheet.js",
+          "bytes": 899,
+          "blob": "8a19e7dffcbae44ca4fa9ad36fecd85509587d49"
+        },
+        {
+          "path": "scripts/rules/feature-sheet.js",
+          "bytes": 11943,
+          "blob": "6a8f961778c7951e8385413833c7753daa887ebf"
+        },
+        {
+          "path": "scripts/rules/resource-tracker.js",
+          "bytes": 1848,
+          "blob": "91d8d3d12bcb68e24fa3c9927f9cdacfd48afc69"
+        },
+        {
+          "path": "scripts/rules/status-items.js",
+          "bytes": 1420,
+          "blob": "10efd8d05e4b9a9b27d0dfac5ba6c2d27c64ac55"
+        },
+        {
+          "path": "scripts/rules/trait-bonuses.js",
+          "bytes": 1575,
+          "blob": "65bb92e43b755b08f21948768cd7b2611209882a"
+        },
+        {
+          "path": "scripts/sheets/character-sheet.js",
+          "bytes": 47549,
+          "blob": "288593644e562382502775d536348344a88e2186"
+        },
+        {
+          "path": "scripts/sheets/charm-sheet.js",
+          "bytes": 729,
+          "blob": "38c5fdc322b5e7840c1708fb9848674fdd15df24"
+        },
+        {
+          "path": "scripts/sheets/feature-item-sheet.js",
+          "bytes": 1435,
+          "blob": "ee7a5100fba03bfffd9f90da37a76ab5e787af95"
+        },
+        {
+          "path": "scripts/sheets/inventory-item-sheet.js",
+          "bytes": 1016,
+          "blob": "f7003148d41900556607da5c3f809006343b5be2"
+        },
+        {
+          "path": "scripts/sheets/status-sheet.js",
+          "bytes": 521,
+          "blob": "3b3d905eeb3f4b87f538659ef765bd88853de523"
+        },
+        {
+          "path": "styles/character-sheet-theme.css",
+          "bytes": 10678,
+          "blob": "41d0138d6ac6e5f470cbe77d454a2e9bc6104dc9"
+        },
+        {
+          "path": "styles/system.css",
+          "bytes": 143185,
+          "blob": "2ac1a409cfbaccfb99d741d1fb66307b79371595"
+        },
+        {
+          "path": "system.json",
+          "bytes": 1242,
+          "blob": "f5234a785a7e5b120ab4f18bb1179ce6290483a7"
+        },
+        {
+          "path": "templates/actor/character-sheet.hbs",
+          "bytes": 53944,
+          "blob": "e27648593581d6e47d80fc2928286276926cb9ff"
+        },
+        {
+          "path": "templates/item/charm-sheet.hbs",
+          "bytes": 1920,
+          "blob": "5e3bd7e249f9cc2d00c7959e4e9469276d08c8e1"
+        },
+        {
+          "path": "templates/item/feature-item-sheet.hbs",
+          "bytes": 9271,
+          "blob": "85ab4626182af5be8697a12df4ede557f308d715"
+        },
+        {
+          "path": "templates/item/inventory-item-sheet.hbs",
+          "bytes": 6783,
+          "blob": "0a013fe18a7fdb345a320bf6865dacf330ab93ab"
+        },
+        {
+          "path": "templates/item/status-sheet.hbs",
+          "bytes": 1056,
+          "blob": "8a76d3628dd065af83566b33f0b4f0ebb9e4da0e"
+        },
+        {
+          "path": "tests/actor-size-library-memo.test.js",
+          "bytes": 9954,
+          "blob": "32dd1a1a83d37aadeea488ee0ea48d7afff8f5c2"
+        },
+        {
+          "path": "tests/actor-trait-integration.test.js",
+          "bytes": 1790,
+          "blob": "2722056cb0c867154861fce77368c65984af51d2"
+        },
+        {
+          "path": "tests/bug-templates-traits.test.js",
+          "bytes": 4317,
+          "blob": "8890a74cf50b587c23bfb8a5a81b288b224124d0"
+        },
+        {
+          "path": "tests/charm-tracker.test.js",
+          "bytes": 3551,
+          "blob": "0d3c0d03e6b53dc6a3a612181baa25dda9764b09"
+        },
+        {
+          "path": "tests/chat-reroll.test.js",
+          "bytes": 12706,
+          "blob": "a9bc961230d96cb20e978a93b513d15d669abc3a"
+        },
+        {
+          "path": "tests/combat-equipment-library.test.js",
+          "bytes": 6570,
+          "blob": "6f194a0b9c999c2923a1177dac7db8ceef892bd5"
+        },
+        {
+          "path": "tests/derived.test.js",
+          "bytes": 3364,
+          "blob": "95448ef0bf66065cbc285fd1bcb03c8cea178e30"
+        },
+        {
+          "path": "tests/effects-sheet.test.js",
+          "bytes": 5756,
+          "blob": "5de40b50b96a48be9e83295e8d6e9951c33f5243"
+        },
+        {
+          "path": "tests/equipment-sheet.test.js",
+          "bytes": 3573,
+          "blob": "5fce19a6c446ceb010255bd7f03f43c078a64959"
+        },
+        {
+          "path": "tests/feature-sheet.test.js",
+          "bytes": 7436,
+          "blob": "f3ccca1f6e99b2ceb60681d0dfc2ab672eab7453"
+        },
+        {
+          "path": "tests/package-assets.test.js",
+          "bytes": 653,
+          "blob": "1591b0f1c0055e22991333de4428c15a3c219822"
+        },
+        {
+          "path": "tests/path-row.test.js",
+          "bytes": 854,
+          "blob": "9d23341494b15d827c21f941626b59ef701c0552"
+        },
+        {
+          "path": "tests/reset-form-order.test.js",
+          "bytes": 1203,
+          "blob": "788771041787b3ce546309710fe0a8f47c1f7291"
+        },
+        {
+          "path": "tests/resource-tracker.test.js",
+          "bytes": 5020,
+          "blob": "f0fe4823770c1662f66d5aa134a0de85eb553bd2"
+        },
+        {
+          "path": "tests/roll-pool.test.js",
+          "bytes": 4971,
+          "blob": "390a9ae5f8cac0d57532465b867e3b27167f34e3"
+        },
+        {
+          "path": "tests/skill-template.test.js",
+          "bytes": 3423,
+          "blob": "9542253ed72754cf92e327b7111fdb73b4ad6186"
+        },
+        {
+          "path": "tests/status-items.test.js",
+          "bytes": 4576,
+          "blob": "faca94e73a9ec6c70db02b45173189e6787ce956"
+        },
+        {
+          "path": "tests/technique-slots.test.js",
+          "bytes": 1956,
+          "blob": "16b4210d6197b41eb579440165dbcb3711c8f973"
+        },
+        {
+          "path": "tests/theme.test.js",
+          "bytes": 3550,
+          "blob": "a58b986d728b78c41ab0510a7679531b52ea367e"
+        },
+        {
+          "path": "tests/trait-slots.test.js",
+          "bytes": 3805,
+          "blob": "696d96bab423d8272d21c60772eaf880fab7afe3"
+        }
+      ]
+    },
+    {
+      "id": "wishtoon",
+      "repository": "WishToon/Hollow-Knight-RPG",
+      "commit": "2416ce41e66d8e09c457030572a781b1aef639b8",
+      "scope": "FULL_PINNED_TREE",
+      "files": [
+        {
+          "path": "Cone Templates.png",
+          "bytes": 19148,
+          "blob": "656679bfefb7ac584591daf90f59baf28c6dcc34"
+        },
+        {
+          "path": "README.md",
+          "bytes": 7095,
+          "blob": "9669368b5e1fdcabf7284e678715800a3ce42413"
+        },
+        {
+          "path": "data.zip",
+          "bytes": 10280960,
+          "blob": "7f5dab619ff62e2481b89aff5fd01fddf07c9a35"
+        },
+        {
+          "path": "fvtt-Actor-template-3wTksSztvfnl8ZRf.json",
+          "bytes": 3830002,
+          "blob": "051b27eccf8b34da0a1f3c427b3f49cf11a59279"
+        },
+        {
+          "path": "fvtt-Actor-template-npc-pjMrwbUgCwhGZo1G.json",
+          "bytes": 5861353,
+          "blob": "e95b385798c1a698654b0d2e05ead517e6baf312"
+        },
+        {
+          "path": "npcs.zip",
+          "bytes": 3124045,
+          "blob": "074f6787b25f30f82ca6e4a03503ffbb5efe9a74"
+        }
+      ]
+    },
+    {
+      "id": "dice-sim",
+      "repository": "DrinkLemonade/HKRPGDiceRoller",
+      "commit": "eaac3b737d7de0d45d650c87d1b516a45cac1adb",
+      "scope": "FULL_PINNED_TREE",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 66,
+          "blob": "dfe0770424b2a19faf507a501ebfc23be8f54e7b"
+        },
+        {
+          "path": ".gitignore",
+          "bytes": 3078,
+          "blob": "68bc17f9ff2104a9d7b6777058bb4c343ca72609"
+        },
+        {
+          "path": "diceroller.py",
+          "bytes": 7688,
+          "blob": "0b13ff309ddcf1683221456db72eddcdbe41fa9b"
+        }
+      ]
+    },
+    {
+      "id": "lazyselkie-ru",
+      "repository": "LazySelkie/hollow-knight-rpg-ru",
+      "commit": "b0b3e1454080ec9ca6978de6bee0b45643962c1c",
+      "scope": "FULL_PINNED_TREE",
+      "files": [
+        {
+          "path": ".gitignore",
+          "bytes": 2513,
+          "blob": "a9b7dc7214af29dfae08908d7c911d84fee07597"
+        },
+        {
+          "path": "README.rst",
+          "bytes": 532,
+          "blob": "f0fc161d83704450a231a165efbd7d6612b4c3b6"
+        },
+        {
+          "path": "docs/Makefile",
+          "bytes": 638,
+          "blob": "d0c3cbf1020d5c292abdedf27627c6abe25e2293"
+        },
+        {
+          "path": "docs/make.bat",
+          "bytes": 799,
+          "blob": "6247f7e231716482115f34084ac61030743e0715"
+        },
+        {
+          "path": "docs/source/advancement.rst",
+          "bytes": 3922,
+          "blob": "056ae1d259416e646490e88592b008cafa85105d"
+        },
+        {
+          "path": "docs/source/building your bug.rst",
+          "bytes": 92661,
+          "blob": "47f657266f63de23ada465fb9bbccb96b72dac04"
+        },
+        {
+          "path": "docs/source/changelog.rst",
+          "bytes": 299,
+          "blob": "47c3ba2132c4695ff720db656344cb7d0b2b9907"
+        },
+        {
+          "path": "docs/source/charms.rst",
+          "bytes": 61722,
+          "blob": "aa9c5ccbf083bf736c42547309e73ad5f9f884ca"
+        },
+        {
+          "path": "docs/source/combat.rst",
+          "bytes": 35011,
+          "blob": "53c37bc841bac937174270d13ca268a8082910b8"
+        },
+        {
+          "path": "docs/source/conf.py",
+          "bytes": 738,
+          "blob": "0cf4395034a327023d72c26b5d1b5d5f1f2037c5"
+        },
+        {
+          "path": "docs/source/credits.rst",
+          "bytes": 1968,
+          "blob": "38e6ab8168e4af4f7ed6a0f5d4ada95f12afc553"
+        },
+        {
+          "path": "docs/source/differences.rst",
+          "bytes": 52786,
+          "blob": "f058a6ea552fcdd0a4a3ac503180884e21bdeec6"
+        },
+        {
+          "path": "docs/source/equipment.rst",
+          "bytes": 129862,
+          "blob": "1780aa226dcb1ad07a7e01812372ee3c1c50a8b9"
+        },
+        {
+          "path": "docs/source/glosssary.rst",
+          "bytes": 5106,
+          "blob": "6e941bf5ce81c41ad541db5d01f3dc5a8e6b2496"
+        },
+        {
+          "path": "docs/source/images/Limn.jpg",
+          "bytes": 120076,
+          "blob": "3610a28ad1679fe6450ee5edb40251629ee2e446"
+        },
+        {
+          "path": "docs/source/images/Limn.png",
+          "bytes": 41555,
+          "blob": "a460f2771d951377e181b70ca68f18bfc542e838"
+        },
+        {
+          "path": "docs/source/images/cones.jpg",
+          "bytes": 253383,
+          "blob": "e9695dd254dad4e956e466893bb31bc368cd51f5"
+        },
+        {
+          "path": "docs/source/images/template_big_bug.jpg",
+          "bytes": 305289,
+          "blob": "bc70ab0043ea71f9554e958cee747d6b036ef70a"
+        },
+        {
+          "path": "docs/source/images/template_medium_bug.jpg",
+          "bytes": 290887,
+          "blob": "ca121590c8c52792479e366bd3117b69e98502e8"
+        },
+        {
+          "path": "docs/source/images/template_small_bug.jpg",
+          "bytes": 298999,
+          "blob": "edc199fcd15f8f01afb795d8086490c31966a328"
+        },
+        {
+          "path": "docs/source/index.rst",
+          "bytes": 1790,
+          "blob": "9ed68a1c1a2ead0c3fba1bb9fed59ab7d33f3298"
+        },
+        {
+          "path": "docs/source/links.rst",
+          "bytes": 4787,
+          "blob": "60d91d37d962588a57146c6c94b717428a5d3069"
+        },
+        {
+          "path": "docs/source/magic.rst",
+          "bytes": 68087,
+          "blob": "5708307e1ce6208ea9378f2109bb3263a1700b8f"
+        },
+        {
+          "path": "docs/source/paths.rst",
+          "bytes": 53286,
+          "blob": "506884c959992da61f4c1644841f3e4f7c0e7456"
+        },
+        {
+          "path": "docs/source/preface.rst",
+          "bytes": 10173,
+          "blob": "8149de63f5f4b9618b2811d242d8ae62e7a7a5c7"
+        },
+        {
+          "path": "docs/source/proficiencies.rst",
+          "bytes": 8825,
+          "blob": "e6bd5b4c22c796b2f12c650fb7bd6ee6796e056b"
+        },
+        {
+          "path": "docs/source/social.rst",
+          "bytes": 4590,
+          "blob": "8bfb94124e0c79be7b84ba1778927afd27cfe551"
+        },
+        {
+          "path": "docs/source/time travel rest.rst",
+          "bytes": 9274,
+          "blob": "5780a65d5bc35f16b017093dfcfb604cdfdc22b4"
+        },
+        {
+          "path": "docs/source/weapon arts.rst",
+          "bytes": 55164,
+          "blob": "a5b570cf92b0c6ef51553c93606142f7ca35620c"
+        },
+        {
+          "path": "docs/source/what is a bug.rst",
+          "bytes": 19875,
+          "blob": "2e2c4d3f79afc57fec49441b5d9558c6cfa49ecd"
+        },
+        {
+          "path": "pyproject.toml",
+          "bytes": 177,
+          "blob": "e55cf2a5dea075e78792db93e606109d47facfba"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+[submodule "references/upstream/brj496"]
+	path = references/upstream/brj496
+	url = https://github.com/brj496/UHkRPG.git
+
+[submodule "references/upstream/bobafett89"]
+	path = references/upstream/bobafett89
+	url = https://github.com/Bobafett89/UnofficialHKrpg.git
+
+[submodule "references/upstream/lazyselkie"]
+	path = references/upstream/lazyselkie
+	url = https://github.com/LazySelkie/hollow-knight-rpg.git
+
+[submodule "references/upstream/rose"]
+	path = references/upstream/rose
+	url = https://github.com/Rose1Starlight/Hollow-Knight-RPG.git
+
+[submodule "references/upstream/daniil"]
+	path = references/upstream/daniil
+	url = https://github.com/DaniilDeyron/hollow-knight-rpg.git
+
+[submodule "references/upstream/wishtoon"]
+	path = references/upstream/wishtoon
+	url = https://github.com/WishToon/Hollow-Knight-RPG.git
+
+[submodule "references/upstream/dice-sim"]
+	path = references/upstream/dice-sim
+	url = https://github.com/DrinkLemonade/HKRPGDiceRoller.git
+
+[submodule "references/upstream/lazyselkie-ru"]
+	path = references/upstream/lazyselkie-ru
+	url = https://github.com/LazySelkie/hollow-knight-rpg-ru.git
