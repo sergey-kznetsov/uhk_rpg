@@ -1,0 +1,48 @@
+{
+  "repository": "brj496/UHkRPG",
+  "commit": "1fcb4998594c4b3eb4012afffba697609e7c2625",
+  "license": "MIT",
+  "mode": "REFERENCE_ONLY",
+  "files": [
+    {
+      "path": "LICENSE.txt",
+      "blob": "ac1217bf5cac4e998b2468dd32b003cf24ba448e"
+    },
+    {
+      "path": "module/documents/actor.mjs",
+      "blob": "0a7e0dca4161c85424d77af418c50df9b0d434a9"
+    },
+    {
+      "path": "module/documents/item.mjs",
+      "blob": "7a72abf9ddcef9cbab432d7dbdb9f8c015e141fa"
+    },
+    {
+      "path": "module/data/actor/templates/base-actor.mjs",
+      "blob": "2ade5a6c2d39d124913b6e741f2868e868772d1d"
+    },
+    {
+      "path": "module/data/item/weapon.mjs",
+      "blob": "d46b7cea4bcfa31f621a66879077d7189651e46e"
+    },
+    {
+      "path": "module/data/item/technique.mjs",
+      "blob": "5d8fb846bda6d21bcda4a5983ea3f6ee2043d998"
+    },
+    {
+      "path": "module/data/item/path.mjs",
+      "blob": "78b4abd2c2c1f069108f1f75d0c499fe7679f4dc"
+    },
+    {
+      "path": "module/helpers/effects.mjs",
+      "blob": "4f999aadb4b30e8ecd228277b956c724de2a81b3"
+    },
+    {
+      "path": "module/sheets/actor-sheet.mjs",
+      "blob": "b4651e279cc5e15bd45e46790f4123dabbd1a54a"
+    },
+    {
+      "path": "module/sheets/item-sheet.mjs",
+      "blob": "fa55b05dcacbe6696a31e12a1913c61aa7c9c1c3"
+    }
+  ]
+}
