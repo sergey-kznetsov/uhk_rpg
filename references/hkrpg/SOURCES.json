@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-02",
+  "purpose": "REFERENCE_ONLY",
+  "primaryRepository": "sergey-kznetsov/hk-rpg-foundry",
+  "dnd": {
+    "commit": "a2e1a9e6bc28e7cbcb5d02c1c628b11f36220ce6",
+    "paths": [
+      "source/",
+      "templates/"
+    ],
+    "license": "MIT; existing notices"
+  },
+  "sources": [
+    {
+      "id": "brj496",
+      "repository": "brj496/UHkRPG",
+      "commit": "1fcb4998594c4b3eb4012afffba697609e7c2625",
+      "license": "MIT",
+      "mode": "SNAPSHOT",
+      "foundry": "11",
+      "count": 20,
+      "mechanics": {
+        "actor": [
+          "module/data/actor/templates/base-actor.mjs",
+          "module/data/actor/character.mjs",
+          "module/data/actor/npc.mjs"
+        ],
+        "items": [
+          "module/data/item/weapon.mjs",
+          "module/data/item/armor.mjs",
+          "module/data/item/shield.mjs",
+          "module/data/item/charm.mjs",
+          "module/data/item/consumable.mjs",
+          "module/data/item/modifier.mjs"
+        ],
+        "progression": [
+          "module/data/item/path.mjs",
+          "module/data/item/trait.mjs",
+          "module/data/item/proficiency.mjs"
+        ],
+        "techniques": [
+          "module/data/item/technique.mjs",
+          "module/documents/item.mjs"
+        ],
+        "effects": [
+          "module/helpers/effects.mjs"
+        ],
+        "ui": [
+          "module/sheets/actor-sheet.mjs",
+          "module/sheets/item-sheet.mjs"
+        ]
+      }
+    },
+    {
+      "id": "bobafett89",
+      "repository": "Bobafett89/UnofficialHKrpg",
+      "commit": "b2d8c178f54e0ad4f77dc255408c0454144ec117",
+      "license": "MIT",
+      "mode": "SNAPSHOT",
+      "foundry": "12",
+      "count": 10,
+      "mechanics": {
+        "actor": [
+          "documents/hkrpgActors.mjs"
+        ],
+        "items": [
+          "documents/hkrpgItems.mjs"
+        ],
+        "effects": [
+          "documents/hkrpgEffects.mjs",
+          "documents/hkrpgEffectSheet.mjs"
+        ],
+        "ui": [
+          "documents/hkrpgActorSheet.mjs",
+          "documents/hkrpgItemSheet.mjs"
+        ],
+        "initialization": [
+          "hkrpg.mjs",
+          "system.json"
+        ]
+      }
+    },
+    {
+      "id": "lazyselkie",
+      "repository": "LazySelkie/hollow-knight-rpg",
+      "commit": "7e67b68044e52ea7df236216ac8fc36669edcbed",
+      "license": "MIT",
+      "mode": "SNAPSHOT",
+      "foundry": "10",
+      "count": 10,
+      "mechanics": {
+        "actor": [
+          "module/actor.js",
+          "template.json"
+        ],
+        "rolls": [
+          "module/helper.js",
+          "module/actor.js"
+        ],
+        "ui": [
+          "module/actor-sheet.js",
+          "module/item-sheet.js",
+          "module/token.js"
+        ],
+        "items": [
+          "module/item.js"
+        ]
+      }
+    },
+    {
+      "id": "bcdice",
+      "repository": "bcdice/BCDice",
+      "commit": "8034de791014ca134a7b46e96e4604b59078e2c0",
+      "license": "BSD-3-Clause",
+      "mode": "SNAPSHOT",
+      "count": 3,
+      "mechanics": {
+        "rolls": [
+          "lib/bcdice/game_system/TheUnofficialHollowKnightRPG.rb"
+        ],
+        "tests": [
+          "test/data/TheUnofficialHollowKnightRPG.toml"
+        ]
+      }
+    },
+    {
+      "id": "rose",
+      "repository": "Rose1Starlight/Hollow-Knight-RPG",
+      "commit": "9b96d600ccb1010a94ea1b5c5019ad5d305c9792",
+      "license": "personal use per README; no redistribution permission confirmed",
+      "mode": "LINK_ONLY",
+      "foundry": "14 claimed",
+      "mechanics": {
+        "combat": [
+          "module/documents/item.mjs",
+          "module/documents/actor.mjs",
+          "module/rolls/rolls.mjs"
+        ],
+        "magic": [
+          "module/documents/item.mjs",
+          "module/rolls/rolls.mjs"
+        ],
+        "chat": [
+          "module/hollow-knight.mjs",
+          "templates/chat/damage-card.hbs"
+        ],
+        "ui": [
+          "module/sheets/bug-sheet.mjs",
+          "templates/actors/bug-sheet.hbs"
+        ]
+      }
+    },
+    {
+      "id": "daniil",
+      "repository": "DaniilDeyron/hollow-knight-rpg",
+      "commit": "73f160fd7f40dd6e4d3b393ba60303b3e659fe24",
+      "license": "not specified",
+      "mode": "LINK_ONLY",
+      "foundry": "13",
+      "mechanics": {
+        "audit": [
+          "docs/BOOK_SYSTEM_AUDIT.md",
+          "docs/IMPLEMENTATION_STATUS.md"
+        ],
+        "rolls": [
+          "scripts/rolls/pool.js",
+          "scripts/rolls/chat-reroll.js"
+        ],
+        "traits": [
+          "scripts/data/trait-library.js",
+          "scripts/rules/trait-bonuses.js",
+          "scripts/rules/feature-sheet.js"
+        ],
+        "items": [
+          "scripts/data/combat-equipment-library.js",
+          "scripts/rules/charm-tracker.js"
+        ],
+        "effects": [
+          "scripts/data/effects-catalog.js"
+        ],
+        "resources": [
+          "scripts/rules/resource-tracker.js"
+        ],
+        "ui": [
+          "scripts/sheets/character-sheet.js"
+        ],
+        "tests": [
+          "tests/roll-pool.test.js",
+          "tests/chat-reroll.test.js"
+        ]
+      }
+    },
+    {
+      "id": "wishtoon",
+      "repository": "WishToon/Hollow-Knight-RPG",
+      "commit": "2416ce41e66d8e09c457030572a781b1aef639b8",
+      "license": "not specified",
+      "mode": "LINK_ONLY",
+      "foundry": "12 + Custom System Builder",
+      "mechanics": {
+        "ui": [
+          "README.md",
+          "fvtt-Actor-template-3wTksSztvfnl8ZRf.json",
+          "fvtt-Actor-template-npc-pjMrwbUgCwhGZo1G.json"
+        ]
+      }
+    },
+    {
+      "id": "dice-sim",
+      "repository": "DrinkLemonade/HKRPGDiceRoller",
+      "commit": "eaac3b737d7de0d45d650c87d1b516a45cac1adb",
+      "license": "not specified",
+      "mode": "LINK_ONLY",
+      "mechanics": {
+        "simulation": [
+          "diceroller.py"
+        ]
+      }
+    },
+    {
+      "id": "lazyselkie-ru",
+      "repository": "LazySelkie/hollow-knight-rpg-ru",
+      "commit": "b0b3e1454080ec9ca6978de6bee0b45643962c1c",
+      "license": "not specified; rule text excluded",
+      "mode": "LINK_ONLY",
+      "mechanics": {
+        "documentation": [
+          "README.rst"
+        ]
+      }
+    }
+  ]
+}
